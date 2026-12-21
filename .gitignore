@@ -1,0 +1,17 @@
+# 微信/支付宝导出的账单 CSV（含敏感交易信息），不要提交
+bills/
+
+# Node
+node_modules/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+
+# 工作区内部记录
+.workbuddy/
+
+# 录入工具修改账本前的自动留底
+.entry-backups/
+.app-backups/

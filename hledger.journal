@@ -1,0 +1,32 @@
+; ============================================================
+; hledger 主账本
+;   规范科目表见 accounts.txt（唯一事实来源，不要在此重复维护）
+;   新增/修改科目后运行:  powershell -File tools\check-accounts.ps1
+;   快速录入: Windows 双击 entry.bat，Linux/macOS 运行 ./entry.sh（或两端均可 just entry）
+;   工具功能: 记一笔（模板/重复上笔）、流水（全账本搜索/编辑/删除/CSV 导入导出）、
+;             统计中心（余额/饼图/趋势/预算编辑/月度对比），全部在本机浏览器操作
+;
+; 记账约定:
+;   - 出差"待报销"支出: 照常记 expenses:hotel / expenses:traffic:* 并加 :business: 标签；
+;     报销到账后，在对应垫付交易上追加 ; :reimbursed: 标签表示已冲回（金额不动，
+;     报销款仍按正常到账记账）。just reimburse 只列 :business: 且无 :reimbursed: 的交易。
+;   - 场景用标签不拆科目：:business: 出差 / :travel: 旅游 / :online: 网购 / :person: 送礼对象 / :occasion: 场合 / :service: 数字服务类型
+;   - 货币基金按能否直接支付归类：余额宝可支付 -> assets:wallet:yuebao；
+;     余利宝不可直接支付 -> assets:invest:yulibao
+;
+; 手工记账格式:
+;   2026-08-15 描述
+;       expenses:food:lunch                                   15.50 CNY
+;       assets:bank:ningbo
+; ============================================================
+
+!include ./budget.journal
+
+!include ./5-2026.journal
+!include ./6-2026.journal
+!include ./7-2026.journal
+!include ./8-2026.journal
+!include ./9-2026.journal
+!include ./10-2026.journal
+!include ./11-2026.journal
+!include ./12-2026.journal

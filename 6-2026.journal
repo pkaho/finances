@@ -1,0 +1,627 @@
+2026-06-01 午饭
+    expenses:food:lunch                                            14.60 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:nongye
+
+2026-06-01 购物
+    expenses:shopping:grocery                                      56.70 CNY
+    income:discount                                                -0.01 CNY
+    assets:bank:nongye
+
+2026-06-01 购物
+    expenses:shopping:grocery                                      20.13 CNY
+    assets:bank:nongye
+
+2026-06-01 可乐
+    expenses:drink:tea                                              5.00 CNY
+    assets:bank:nongye
+
+2026-06-01 红薯
+    expenses:food:snack                                             5.00 CNY
+    assets:wallet:wechat
+
+2026-06-01 余利宝收益汇总
+    assets:invest:yulibao                                           4.35 CNY
+    income:invest:interest
+
+2026-06-02 抽纸
+    expenses:shopping:grocery                                       5.00 CNY
+    assets:bank:nongye
+
+2026-06-02 午饭
+    expenses:food:lunch                                            24.50 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:nongye
+
+2026-06-02 晚饭
+    expenses:food:dinner                                           16.00 CNY
+    assets:bank:nongye
+
+2026-06-02 西瓜
+    expenses:food:fruit                                             9.70 CNY
+    assets:bank:nongye
+
+2026-06-03 午饭
+    expenses:food:lunch                                            19.60 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:nongye
+
+2026-06-03 黄瓜
+    expenses:shopping:grocery                                       2.80 CNY
+    assets:wallet:wechat
+
+2026-06-03 水费
+    expenses:home:water                                            20.08 CNY
+    assets:bank:nongye
+
+2026-06-03 水果
+    expenses:food:fruit                                             8.39 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:nongye
+
+2026-06-04 午饭
+    expenses:food:lunch                                            22.00 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:nongye
+
+2026-06-04 购物
+    expenses:shopping:grocery                                      39.01 CNY
+    income:discount                                                -0.14 CNY
+    income:discount                                                -0.10 CNY
+    assets:bank:nongye
+
+2026-06-04 红薯
+    expenses:food:snack                                             4.80 CNY
+    assets:wallet:wechat
+
+2026-06-04 买菜
+    expenses:shopping:grocery                                       6.00 CNY
+    assets:bank:nongye
+
+2026-06-04 电费
+    expenses:home:electricity                                      20.08 CNY
+    assets:bank:nongye
+
+2026-06-04 网购: 特恩斯剪刀+水果刀
+    ; :online:tb
+    expenses:shopping:homeware                                     15.33 CNY
+    assets:bank:nongye
+
+2026-06-05 端午回家车票
+    expenses:traffic:train                                        217.50 CNY
+    assets:bank:nongye
+
+2026-06-05 午饭
+    expenses:food:lunch                                            24.30 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:ningbo
+
+2026-06-05 剪头发
+    expenses:personal:haircut                                      30.00 CNY
+    assets:bank:ningbo
+
+2026-06-05 晚饭
+    expenses:food:dinner                                           31.30 CNY
+    income:discount                                                -0.58 CNY
+    assets:bank:ningbo
+
+2026-06-05 网购(药): 尿素乳膏
+    ; :online:tb
+    expenses:shopping:medicine                                      2.54 CNY
+    assets:bank:ningbo
+
+2026-06-06 午饭
+    expenses:food:lunch                                            23.20 CNY
+    assets:bank:ningbo
+
+2026-06-06 晚饭
+    expenses:food:dinner                                           23.50 CNY
+    assets:bank:ningbo
+
+2026-06-06 水果
+    expenses:food:fruit                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-06-06 包子+烧麦
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-06-07 午饭
+    expenses:food:lunch                                            29.90 CNY
+    assets:bank:ningbo
+
+2026-06-07 奶茶
+    expenses:drink:milktea                                         12.30 CNY
+    assets:bank:ningbo
+
+2026-06-07 晚饭
+    expenses:food:dinner                                           25.30 CNY
+    assets:bank:ningbo
+
+2026-06-07 购物
+    expenses:shopping:grocery                                      42.21 CNY
+    assets:bank:ningbo
+
+2026-06-08 共享单车
+    expenses:traffic:bike                                           1.50 CNY
+    assets:bank:nongye
+
+2026-06-08 午饭
+    expenses:food:lunch                                            17.30 CNY
+    assets:bank:ningbo
+
+2026-06-08 红薯
+    expenses:food:snack                                             6.60 CNY
+    assets:bank:ningbo
+
+2026-06-08 高铁: 候补端午返程车票
+    expenses:traffic:train                                        220.00 CNY
+    assets:bank:ningbo
+
+2026-06-09 午饭
+    expenses:food:lunch                                            18.60 CNY
+    assets:bank:ningbo
+
+2026-06-09 桃子
+    expenses:food:fruit                                             4.40 CNY
+    assets:bank:ningbo
+
+2026-06-10 房租(6.11-7.11)
+    expenses:home:rent                                           1200.00 CNY
+    assets:bank:ningbo
+
+2026-06-10 7月房租
+    expenses:home:electricity                                      20.08 CNY
+    assets:bank:ningbo
+
+2026-06-10 午饭
+    expenses:food:lunch                                            17.80 CNY
+    assets:bank:ningbo
+
+2026-06-10 买菜
+    expenses:shopping:grocery                                      17.50 CNY
+    assets:bank:ningbo
+
+2026-06-10 红薯
+    expenses:food:snack                                             5.50 CNY
+    assets:bank:ningbo
+
+2026-06-11 午饭
+    expenses:food:lunch                                            15.70 CNY
+    assets:bank:ningbo
+
+2026-06-11 抽纸+元气森林
+    expenses:food:lunch                                            10.50 CNY
+    income:discount                                                -1.08 CNY
+    assets:bank:ningbo
+
+2026-06-11 购物
+    expenses:shopping:grocery                                      44.95 CNY
+    income:discount                                                -0.75 CNY
+    assets:bank:ningbo
+
+2026-06-12 网购: 厨房防烫夹
+    ; :online:dy
+    expenses:shopping:homeware                                      0.01 CNY
+    assets:bank:nongye
+
+2026-06-12 网购: 胡桃木单人碗
+    ; :online:dy
+    expenses:shopping:homeware                                      0.01 CNY
+    assets:bank:nongye
+
+2026-06-12 水
+    expenses:drink:water                                            2.00 CNY
+    income:discount                                                -0.36 CNY
+    assets:bank:ningbo
+
+2026-06-12 午饭
+    expenses:food:lunch                                            15.50 CNY
+    assets:bank:ningbo
+
+2026-06-12 晚饭
+    expenses:food:lunch                                            16.90 CNY
+    assets:bank:ningbo
+
+2026-06-12 生椰拿铁
+    expenses:drink:coffee                                           6.81 CNY
+    assets:bank:ningbo
+
+2026-06-13 午饭
+    expenses:food:lunch                                            19.00 CNY
+    assets:bank:ningbo
+
+2026-06-13 茶π
+    expenses:drink:tea                                              5.50 CNY
+    assets:bank:ningbo
+
+2026-06-13 晚饭
+    expenses:food:dinner                                           16.00 CNY
+    income:discount                                                -0.53 CNY
+    assets:bank:ningbo
+
+2026-06-13 奶茶
+    expenses:drink:milktea                                          5.61 CNY
+    assets:bank:ningbo
+
+2026-06-13 卤菜
+    expenses:food:supper                                           22.00 CNY
+    assets:bank:ningbo
+
+2026-06-14 午饭
+    expenses:food:lunch                                            25.10 CNY
+    assets:bank:ningbo
+
+2026-06-14 晚饭
+    expenses:food:dinner                                           22.80 CNY
+    assets:bank:ningbo
+
+2026-06-14 购物
+    expenses:shopping:grocery                                      21.23 CNY
+    assets:bank:ningbo
+
+2026-06-15 骑车
+    expenses:traffic:bike                                           1.50 CNY
+    assets:bank:ningbo
+
+2026-06-15 午饭
+    expenses:food:lunch                                            15.50 CNY
+    assets:bank:ningbo
+
+2026-06-15  美团小黄车月卡（骑行卡）
+    expenses:traffic:bike                                          18.80 CNY
+    assets:bank:ningbo
+
+2026-06-15  5月工资
+    assets:bank:ningbo                                          11033.40 CNY
+    liabilities:deduction:social                                 1428.00 CNY
+    liabilities:deduction:housingfund                             952.00 CNY
+    liabilities:deduction:tax                                     186.60 CNY
+    income:work:salary
+
+2026-06-15  西瓜
+    expenses:food:fruit                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-06-15 晚饭
+    expenses:food:dinner                                           12.90 CNY
+    assets:bank:ningbo
+
+2026-06-16 午饭
+    expenses:food:lunch                                            23.19 CNY
+    assets:bank:ningbo
+
+2026-06-16 水费
+    expenses:home:water                                            20.08 CNY
+    assets:bank:ningbo
+
+2026-06-16 电费
+    expenses:home:electricity                                      20.08 CNY
+    assets:bank:ningbo
+
+2026-06-16 晚饭
+    expenses:food:dinner                                           12.90 CNY
+    assets:bank:ningbo
+
+2026-06-16 夜宵
+    expenses:food:supper                                           56.56 CNY
+    assets:bank:ningbo
+
+2026-06-16 三得利乌龙茶
+    expenses:drink:tea                                              4.50 CNY
+    income:discount                                                -0.50 CNY
+    assets:bank:ningbo
+
+2026-06-17 午饭
+    expenses:food:lunch                                            14.10 CNY
+    assets:bank:ningbo
+
+2026-06-17 零食
+    expenses:food:snack                                            12.90 CNY
+    assets:bank:ningbo
+
+2026-06-17 晚饭
+    expenses:food:dinner                                           15.38 CNY
+    assets:bank:ningbo
+
+2026-06-17 水果
+    expenses:food:fruit                                            21.19 CNY
+    assets:bank:ningbo
+
+2026-06-17 包子+酸梅汤
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-06-18 包子+牛奶
+    expenses:food:snack                                             7.50 CNY
+    assets:bank:ningbo
+
+2026-06-18 高铁: 端午回家车票改签退费
+    assets:bank:nongye                                            217.50 CNY
+    expenses:traffic:train
+
+2026-06-18 高铁: 端午回家车票改签付费
+    expenses:traffic:train                                        228.47 CNY
+    assets:bank:ningbo
+
+2026-06-18 打车: 温州南-桥下
+    expenses:traffic:taxi                                          39.29 CNY
+    assets:bank:ningbo
+
+2026-06-18 高速费: 温州南-桥下
+    expenses:traffic:toll                                          12.00 CNY
+    assets:bank:nongye
+
+2026-06-18 公交: 桥下-坑口
+    expenses:traffic:bus                                            3.00 CNY
+    assets:bank:nongye
+
+2026-06-18 老婆大人
+    expenses:shopping:grocery                                     121.55 CNY
+    assets:bank:ningbo
+
+2026-06-18 一鸣
+    expenses:drink:milk                                            14.00 CNY
+    assets:bank:ningbo
+
+2026-06-18 香蕉
+    expenses:food:fruit                                            11.00 CNY
+    assets:bank:ningbo
+
+2026-06-18 蜂蜜面包
+    expenses:food:snack                                            26.00 CNY
+    assets:bank:ningbo
+
+2026-06-18 凉菜
+    expenses:food:snack                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-06-19 母亲节红包
+    ; :person:mother
+    ; :occasion:mothers-day
+    expenses:gifts                                                200.00 CNY
+    assets:bank:ningbo
+
+2026-06-21 农行活期存款利息
+  assets:bank:nongye                                                0.81 CNY
+  income:invest:interest
+
+2026-06-21 宁波银行活期存款利息
+  assets:bank:ningbo                                                0.19 CNY
+  income:invest:interest
+
+2026-06-21 父亲节红包
+    ; :person:father
+    ; :occasion:fathers-day
+    expenses:gifts                                                200.00 CNY
+    assets:bank:ningbo
+
+2026-06-21 公交: 坑口-桥下
+    expenses:traffic:bus                                            3.00 CNY
+    assets:bank:nongye
+
+2026-06-21 茶π
+    expenses:drink:tea                                              5.00 CNY
+    assets:bank:ningbo
+
+2026-06-21 打车: 桥下-温州南
+    expenses:traffic:taxi                                          56.00 CNY
+    income:discount                                               -15.00 CNY
+    assets:bank:ningbo
+
+2026-06-21 纸
+    expenses:shopping:grocery                                       3.00 CNY
+    assets:bank:nongye
+
+2026-06-21 桃子
+    expenses:food:fruit                                             5.80 CNY
+    assets:bank:nongye
+;
+2026-06-21 地铁: 松江站-九亭
+    expenses:traffic:metro                                          4.00 CNY
+    assets:bank:nongye
+
+2026-06-21 公交: 九亭地铁-松沪苑
+    expenses:traffic:bus                                            1.00 CNY
+    assets:bank:nongye
+
+2026-06-21 可乐
+    expenses:drink:water                                            3.00 CNY
+    assets:bank:ningbo
+
+2026-06-21 晚饭
+    expenses:food:dinner                                           23.60 CNY
+    assets:bank:ningbo
+
+2026-06-22 水
+    expenses:drink:water                                            2.00 CNY
+    income:discount                                                -0.22 CNY
+    assets:bank:nongye
+
+2026-06-22 午饭
+    expenses:food:lunch                                            13.90 CNY
+    assets:bank:ningbo
+
+2026-06-22 晚饭
+    expenses:food:dinner                                           28.36 CNY
+    assets:bank:ningbo
+
+2026-06-22 购物
+    expenses:shopping:grocery                                      39.00 CNY
+    assets:bank:ningbo
+
+2026-06-23 午饭
+    expenses:food:lunch                                            13.90 CNY
+    income:discount                                                -1.28 CNY
+    assets:bank:ningbo
+
+2026-06-23 晚饭
+    expenses:food:dinner                                           17.90 CNY
+    income:discount                                                -0.12 CNY
+    assets:bank:ningbo
+
+2026-06-23 小象超市返还
+    assets:bank:nongye                                              0.30 CNY
+    income:discount                                                -0.30 CNY
+
+2026-06-23 水果
+    expenses:food:dinner                                            6.70 CNY
+    assets:bank:nongye
+
+2026-06-23 零食
+    expenses:food:snack                                             8.50 CNY
+    assets:bank:nongye
+
+2026-06-23 炸鸡腿
+    expenses:food:supper                                           13.60 CNY
+    assets:bank:ningbo
+
+2026-06-23 基金收益汇总
+    assets:wallet:yuebao                                            0.03 CNY
+    income:invest:fund-profit
+
+2026-06-24 午饭
+    expenses:food:lunch                                            20.00 CNY
+    assets:bank:ningbo
+
+2026-06-24 茶π
+    expenses:drink:tea                                              5.50 CNY
+    income:discount                                                -0.19 CNY
+    assets:bank:nongye
+
+2026-06-24 雪糕
+    expenses:food:snack                                             5.00 CNY
+    assets:bank:nongye
+
+2026-06-24 晚饭
+    expenses:food:dinner                                           24.36 CNY
+    assets:bank:ningbo
+
+2026-06-25 午饭
+    expenses:food:lunch                                            14.00 CNY
+    income:discount                                                -0.20 CNY
+    assets:bank:nongye
+
+2026-06-25 可乐
+    expenses:drink:water                                            3.50 CNY
+    assets:bank:nongye
+
+2026-06-25 晚饭
+    expenses:food:dinner                                           36.31 CNY
+    assets:bank:nongye
+
+2026-06-25 夜宵
+    expenses:food:supper                                           26.00 CNY
+    assets:bank:nongye
+
+2026-06-25 桃子
+    expenses:food:fruit                                             6.60 CNY
+    assets:bank:nongye
+
+2026-06-25 电费
+    expenses:home:electricity                                      20.08 CNY
+    assets:bank:ningbo
+
+2026-06-26 广电话费
+    expenses:phone:bill                                            30.00 CNY
+    income:discount                                                -0.10 CNY
+    assets:bank:nongye
+
+2026-06-26 纸
+    expenses:shopping:grocery                                       5.00 CNY
+    income:discount                                                -1.00 CNY
+    assets:bank:nongye
+
+2026-06-26 午饭
+    expenses:food:lunch                                            15.40 CNY
+    assets:bank:nongye
+
+2026-06-26 零食
+    expenses:food:snack                                            10.50 CNY
+    assets:bank:nongye
+
+2026-06-26 晚饭
+    expenses:food:dinner                                           28.48 CNY
+    assets:bank:ningbo
+
+2026-06-27 午饭
+    expenses:food:lunch                                            25.90 CNY
+    assets:bank:ningbo
+
+2026-06-27 晚饭
+    expenses:food:dinner                                           19.90 CNY
+    assets:bank:ningbo
+
+2026-06-27 黄桃
+    expenses:food:fruit                                             9.40 CNY
+    assets:bank:nongye
+
+2026-06-27 包子
+    expenses:food:snack                                             4.00 CNY
+    assets:bank:nongye
+
+2026-06-27 零食
+    expenses:food:snack                                            19.50 CNY
+    income:discount                                                -2.00 CNY
+    assets:bank:ningbo
+
+2026-06-28 午饭
+    expenses:food:lunch                                            10.99 CNY
+    assets:bank:ningbo
+
+2026-06-28 奶茶
+    expenses:drink:milktea                                          6.44 CNY
+    assets:bank:ningbo
+
+2026-06-28 桃子
+    expenses:food:fruit                                            11.00 CNY
+    assets:bank:ningbo
+
+2026-06-28 包子+茶叶蛋
+    expenses:food:snack                                             6.00 CNY
+    assets:bank:ningbo
+
+2026-06-28 晚饭
+    expenses:food:dinner                                           22.78 CNY
+    assets:bank:ningbo
+
+2026-06-29 宁波银行转给农行服务费
+    assets:bank:nongye                                              2.00 CNY
+    assets:bank:ningbo
+
+2026-06-29 农行服务费
+    expenses:bank:servicecharge                                     2.00 CNY
+    assets:bank:nongye
+
+2026-06-29 午饭
+    expenses:food:lunch                                            19.90 CNY
+    assets:bank:ningbo
+
+2026-06-29 晚饭
+    expenses:food:dinner                                           19.78 CNY
+    assets:bank:ningbo
+
+2026-06-29 盒马买菜
+    expenses:shopping:grocery                                      17.87 CNY
+    assets:bank:ningbo
+
+2026-06-29 桃子
+    expenses:food:fruit                                             4.30 CNY
+    assets:bank:ningbo
+
+2026-06-29 包子
+    expenses:food:snack                                             5.50 CNY
+    assets:bank:ningbo
+
+2026-06-29 盒马退还
+    assets:bank:ningbo                                              0.04 CNY
+    income:discount                                                -0.04 CNY
+
+2026-06-30 午饭
+    expenses:food:lunch                                            19.87 CNY
+    assets:bank:ningbo
+
+2026-06-30 网购：内裤
+    ; :online:tb
+    expenses:shopping:clothing                                     12.21 CNY
+    assets:bank:ningbo

@@ -1,0 +1,1033 @@
+2026-07-01 余利宝收益汇总
+    assets:invest:yulibao                                          19.22 CNY
+    income:invest:interest
+
+2026-07-01 出差机票：上海虹桥t2 - 成都天府
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:flight                                      1650.00 CNY
+    assets:bank:ningbo
+
+2026-07-01 午饭
+    expenses:food:lunch                                            14.70 CNY
+    assets:bank:ningbo
+
+2026-07-01 出差购物：防尘服+手套+鞋套+口罩
+    ; :online:jd
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:shopping:clothing                                     74.52 CNY
+    assets:bank:ningbo
+
+2026-07-01 出差购物：劳保鞋
+    ; :online:tb
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:shopping:clothing                                    204.00 CNY
+    assets:bank:ningbo
+
+2026-07-01 出差购物：反光衣+安全帽3套
+    ; :online:jd
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:shopping:clothing                                     95.05 CNY
+    assets:bank:ningbo
+
+2026-07-01 网购：短袖
+    ; :online:tb
+    expenses:shopping:clothing                                     17.50 CNY
+    assets:bank:ningbo
+
+2026-07-01 电费
+    expenses:home:electricity                                      20.08 CNY
+    assets:bank:ningbo
+
+2026-07-01 包子
+    expenses:food:snack                                             6.00 CNY
+    assets:bank:ningbo
+
+2026-07-01 可乐
+    expenses:drink:water                                            3.50 CNY
+    income:discount                                                -0.11 CNY
+    assets:bank:ningbo
+
+2026-07-01 晚饭
+    expenses:food:dinner                                           13.60 CNY
+    assets:bank:ningbo
+
+2026-07-02 出差打车：松沪苑-上海虹桥T2
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                          37.00 CNY
+    assets:bank:ningbo
+
+2026-07-02 出差动车：成都东-什邡西
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:train                                         30.00 CNY
+    assets:bank:ningbo
+
+2026-07-02 出差住宿：住宿房费
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:hotel                                                600.00 CNY
+    assets:bank:ningbo
+
+2026-07-03 午饭
+    expenses:food:lunch                                            15.50 CNY
+    assets:bank:ningbo
+
+2026-07-03 可乐+酸奶
+    expenses:drink:water                                            8.00 CNY
+    assets:bank:ningbo
+
+2026-07-03 冒菜
+    expenses:food:dinner                                           33.00 CNY
+    assets:bank:ningbo
+
+2026-07-03 冰粉
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-07-03 葡萄
+    expenses:food:fruit                                             6.20 CNY
+    assets:bank:ningbo
+
+2026-07-03 水
+    expenses:drink:water                                            3.00 CNY
+    assets:bank:ningbo
+
+2026-07-04 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-04 酸奶
+    expenses:drink:milk                                             3.00 CNY
+    assets:bank:ningbo
+
+2026-07-04 冰粉
+    expenses:food:snack                                             6.00 CNY
+    assets:bank:ningbo
+
+2026-07-04 晚饭
+    expenses:food:dinner                                           22.90 CNY
+    assets:bank:ningbo
+
+2026-07-05 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-05 晚饭
+    expenses:food:dinner                                           14.00 CNY
+    assets:bank:ningbo
+
+2026-07-05 冰粉
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-07-05 葡萄
+    expenses:food:fruit                                            10.00 CNY
+    assets:bank:ningbo
+
+2026-07-05 可乐
+    expenses:drink:water                                            3.00 CNY
+    assets:bank:ningbo
+
+2026-07-06 网购：柯柯生日礼物(书)
+    ; :online:tb
+    ; :person:keke
+    ; :occasion:birthday
+    expenses:gifts                                                140.70 CNY
+    assets:bank:ningbo
+
+2026-07-06 出差住宿：住宿房费
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:hotel                                                600.00 CNY
+    assets:bank:ningbo
+
+2026-07-06 网购：犀牛剃须刀
+    ; :online:pdd
+    expenses:shopping:toiletries                                    3.71 CNY
+    assets:bank:ningbo
+
+2026-07-06 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.20 CNY
+    assets:bank:ningbo
+
+2026-07-06 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.90 CNY
+    assets:bank:ningbo
+
+2026-07-06 零食
+    expenses:food:snack                                            11.00 CNY
+    income:discount                                                -0.11 CNY
+    assets:bank:ningbo
+
+2026-07-07 午饭
+    expenses:food:lunch                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-07 理发
+    expenses:personal:haircut                                      25.00 CNY
+    assets:bank:ningbo
+
+2026-07-07 茶饮料
+    expenses:drink:tea                                              4.00 CNY
+    assets:bank:ningbo
+
+2026-07-07 晚饭
+    expenses:food:dinner                                           10.00 CNY
+    assets:bank:ningbo
+
+2026-07-07 冰粉+双皮奶
+    expenses:food:snack                                            10.00 CNY
+    assets:bank:ningbo
+
+2026-07-08 茶饮料
+    expenses:drink:tea                                             10.00 CNY
+    assets:bank:ningbo
+
+2026-07-08 房租(7.11-8.11)
+    expenses:home:rent                                           1200.00 CNY
+    assets:bank:ningbo
+
+2026-07-08 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-08 海之言x3
+    expenses:drink:water                                           15.00 CNY
+    assets:bank:ningbo
+
+2026-07-08 出差打车：现场回酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.27 CNY
+    assets:bank:ningbo
+
+2026-07-08 零食
+    expenses:food:snack                                             9.50 CNY
+    income:discount                                                -0.15 CNY
+    assets:bank:ningbo
+
+2026-07-08 晚饭
+    expenses:food:dinner                                           58.00 CNY
+    assets:bank:ningbo
+
+2026-07-09 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-09 出差打车：酒店到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.20 CNY
+    assets:bank:ningbo
+
+2026-07-09 冰粉
+    expenses:food:snack                                            10.00 CNY
+    assets:bank:ningbo
+
+2026-07-09 出差打车：现场到酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.90 CNY
+    assets:bank:ningbo
+
+2026-07-09 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-07-09 奶茶
+    expenses:drink:milktea                                          9.90 CNY
+    assets:bank:ningbo
+
+2026-07-10 出差打车：宾馆到酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.20 CNY
+    assets:bank:ningbo
+
+2026-07-10 包子+鸡蛋
+    expenses:food:lunch                                             3.50 CNY
+    assets:bank:ningbo
+
+2026-07-10 茶π
+    expenses:drink:tea                                              5.00 CNY
+    assets:bank:ningbo
+
+2026-07-10 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.24 CNY
+    assets:bank:ningbo
+
+2026-07-10 茶饮料
+    expenses:drink:tea                                              5.00 CNY
+    assets:bank:ningbo
+
+2026-07-10 午饭
+    expenses:food:lunch                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-10 网购：777小号指甲刀
+    ; :online:pdd
+    expenses:shopping:toiletries                                   11.73 CNY
+    assets:bank:ningbo
+
+2026-07-10 网购：掏耳勺
+    ; :online:pdd
+    expenses:shopping:toiletries                                    4.90 CNY
+    assets:bank:ningbo
+
+2026-07-10 晚饭
+    expenses:food:dinner                                           18.00 CNY
+    assets:bank:ningbo
+
+2026-07-10 冰粉
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-07-10 零食
+    expenses:food:snack                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-11 历史订单退款
+    assets:wallet:yuebao                                            0.25 CNY
+    equity:opening-balances
+
+2026-07-11 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-07-11 卤肉
+    expenses:food:supper                                           63.00 CNY
+    assets:bank:ningbo
+
+2026-07-11 奶茶
+    expenses:drink:milktea                                          9.90 CNY
+    assets:bank:ningbo
+
+2026-07-11 花生
+    expenses:food:snack                                             5.00 CNY
+    assets:bank:ningbo
+
+2026-07-11 出差住宿：住宿房费
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:hotel                                                600.00 CNY
+    assets:bank:ningbo
+
+2026-07-12 历史订单退款
+    assets:bank:pufa                                                1.00 CNY
+    equity:opening-balances
+
+2026-07-12 网购：洗面奶
+    ; :online:tb
+    expenses:shopping:toiletries                                   29.90 CNY
+    assets:bank:ningbo
+
+2026-07-12 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-12 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-07-12 奶茶
+    expenses:drink:milktea                                          9.90 CNY
+    assets:bank:ningbo
+
+2026-07-12 功能饮料
+    expenses:drink:water                                           12.00 CNY
+    assets:bank:ningbo
+
+2026-07-12 零食
+    expenses:food:snack                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-12 出差打车：宾馆到酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.90 CNY
+    assets:bank:ningbo
+
+2026-07-12 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.20 CNY
+    assets:bank:ningbo
+
+2026-07-13 葡萄饮料
+    expenses:drink:water                                            5.00 CNY
+    assets:bank:ningbo
+
+2026-07-13 绿豆沙
+    expenses:drink:water                                            8.00 CNY
+    assets:bank:ningbo
+
+2026-07-13 海之言
+    expenses:drink:water                                            4.00 CNY
+    assets:bank:ningbo
+
+2026-07-13 卤菜
+    expenses:food:supper                                           24.00 CNY
+    assets:bank:ningbo
+
+2026-07-13 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-13 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-07-13 出差打车：宾馆到酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.36 CNY
+    assets:bank:ningbo
+
+2026-07-13 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.90 CNY
+    assets:bank:ningbo
+
+2026-07-14 冰粉
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-07-14 葡萄
+    expenses:food:fruit                                            15.00 CNY
+    assets:bank:ningbo
+
+2026-07-14 袋子
+    expenses:shopping:grocery                                      10.00 CNY
+    assets:bank:ningbo
+
+2026-07-14 柠檬水
+    expenses:drink:water                                            5.00 CNY
+    assets:bank:ningbo
+
+2026-07-14 奶茶
+    expenses:drink:milktea                                          6.90 CNY
+    assets:bank:ningbo
+
+2026-07-14 零食
+    expenses:food:snack                                             8.50 CNY
+    assets:bank:ningbo
+
+2026-07-14 午饭
+    expenses:food:lunch                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-14 出差打车：宾馆到酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.90 CNY
+    assets:bank:ningbo
+
+2026-07-14 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.80 CNY
+    assets:bank:ningbo
+
+2026-07-15 奶茶
+    expenses:drink:milktea                                          9.00 CNY
+    assets:bank:ningbo
+
+2026-07-15 午饭
+    expenses:food:lunch                                            18.00 CNY
+    assets:bank:ningbo
+
+2026-07-15 6月工资
+    assets:bank:ningbo                                          11033.40 CNY
+    liabilities:deduction:social                                 1428.00 CNY
+    liabilities:deduction:housingfund                             952.00 CNY
+    liabilities:deduction:tax                                     186.60 CNY
+    income:work:salary
+
+2026-07-15 奶茶
+    expenses:drink:milktea                                          8.90 CNY
+    assets:bank:ningbo
+
+2026-07-15 零食
+    expenses:food:snack                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-16 奶茶
+    expenses:drink:milktea                                          7.90 CNY
+    assets:bank:ningbo
+
+2026-07-16 午饭
+    expenses:food:lunch                                             8.00 CNY
+    assets:bank:ningbo
+
+2026-07-16 晚饭
+    expenses:food:dinner                                           14.00 CNY
+    assets:bank:ningbo
+
+2026-07-16 卤菜
+    expenses:food:supper                                           25.00 CNY
+    assets:bank:ningbo
+
+2026-07-16 零食
+    expenses:food:snack                                            13.00 CNY
+    assets:bank:ningbo
+
+2026-07-16 饮料
+    expenses:drink:water                                            4.00 CNY
+    assets:bank:ningbo
+
+2026-07-16 网购：裤子
+    ; :online:pdd
+    expenses:shopping:clothing                                     16.90 CNY
+    assets:bank:ningbo
+
+2026-07-16 出差购物：键盘鼠标+分线器
+    ; :online:jd
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:shopping:electronics                                  45.42 CNY
+    assets:bank:ningbo
+
+2026-07-17 出差住宿：住宿房费
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:hotel                                                600.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 出差打车：宾馆到酒店
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.74 CNY
+    assets:bank:ningbo
+
+2026-07-17 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.90 CNY
+    assets:bank:ningbo
+
+2026-07-17 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 晚饭
+    expenses:food:dinner                                           15.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 卤菜
+    expenses:food:supper                                           20.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 零食
+    expenses:food:snack                                            10.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 饮料
+    expenses:drink:water                                            6.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 饮料
+    expenses:drink:water                                            6.00 CNY
+    assets:bank:ningbo
+
+2026-07-17 网购: 双氯芬酸钠栓
+    ; :online:tb
+    expenses:shopping:medicine                                      6.20 CNY
+    assets:bank:ningbo
+
+2026-07-18 午饭
+    expenses:food:lunch                                             8.00 CNY
+    assets:bank:ningbo
+
+2026-07-18 肾石通颗粒(网上6块)
+    expenses:shopping:medicine                                     35.00 CNY
+    assets:bank:ningbo
+
+2026-07-18 葡萄
+    expenses:food:fruit                                             4.00 CNY
+    assets:bank:ningbo
+
+2026-07-18 葡萄
+    expenses:food:fruit                                             4.00 CNY
+    assets:bank:ningbo
+
+2026-07-18 晚饭
+    expenses:food:dinner                                          128.00 CNY
+    assets:bank:ningbo
+
+2026-07-19 出差收快递：DGX Spark 顺风到付
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:misc:express                                         214.00 CNY
+    assets:bank:ningbo
+
+2026-07-19 药：双氯芬酸钠栓
+    expenses:shopping:medicine                                     10.00 CNY
+    assets:bank:ningbo
+
+2026-07-19 药：盐酸坦索罗辛缓释胶囊
+    expenses:shopping:medicine                                     18.00 CNY
+    assets:bank:ningbo
+
+2026-07-19 水
+    expenses:drink:water                                            2.00 CNY
+    assets:bank:pufa
+
+2026-07-19 打车：快递站到宾馆
+    expenses:traffic:taxi                                           5.90 CNY
+    assets:bank:ningbo
+
+2026-07-19 网购：收纳袋(飞机包)
+    ; :online:pdd
+    expenses:shopping:grocery                                       8.25 CNY
+    assets:wallet:alipay
+
+2026-07-19 宁波银行转到支付宝余额
+    assets:wallet:alipay                                         2350.18 CNY
+    assets:bank:ningbo
+
+2026-07-19 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-07-19 支付宝余额转到宁波银行（补晚饭钱）
+    assets:bank:ningbo                                              9.00 CNY
+    assets:wallet:alipay
+
+2026-07-19 葡萄
+    expenses:food:fruit                                             3.00 CNY
+    assets:bank:ningbo
+
+2026-07-19 支付宝余额转到宁波银行（补葡萄钱）
+    assets:bank:ningbo                                              3.00 CNY
+    assets:wallet:alipay
+
+2026-07-19 奶茶
+    expenses:drink:milktea                                          9.90 CNY
+    assets:bank:ningbo
+
+2026-07-19 支付宝余额转到宁波银行（补奶茶钱）
+    assets:bank:ningbo                                              9.90 CNY
+    assets:wallet:alipay
+
+2026-07-19 支付宝余额转到宁波银行
+    assets:bank:ningbo                                            100.00 CNY
+    assets:wallet:alipay
+
+2026-07-19 鸭腿
+    expenses:food:supper                                            6.00 CNY
+    assets:wallet:alipay
+
+2026-07-19 面包
+    expenses:food:bread                                            10.00 CNY
+    assets:wallet:alipay
+
+2026-07-19 余额宝转到支付宝余额
+    assets:wallet:alipay                                            1.86 CNY
+    assets:wallet:yuebao
+
+2026-07-20 余额自动转到余额宝
+    assets:wallet:yuebao                                         2205.89 CNY
+    assets:wallet:alipay
+
+2026-07-20 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.90 CNY
+    assets:bank:ningbo
+
+2026-07-20 红富士拿铁
+    expenses:drink:coffee                                          12.00 CNY
+    assets:bank:ningbo
+
+2026-07-20 晚饭
+    expenses:food:dinner                                            8.00 CNY
+    assets:wallet:yuebao
+
+2026-07-20 鸭腿
+    expenses:food:supper                                            6.00 CNY
+    assets:wallet:yuebao
+
+2026-07-20 DeepSeek 余额
+    ; :service:ai
+    expenses:digital                                               10.00 CNY
+    assets:wallet:yuebao
+
+2026-07-21 晚饭
+    expenses:food:dinner                                           15.00 CNY
+    assets:wallet:yuebao
+
+2026-07-21 鸭腿
+    expenses:food:supper                                           14.00 CNY
+    assets:wallet:yuebao
+
+2026-07-21 面包
+    expenses:food:bread                                             6.00 CNY
+    assets:wallet:yuebao
+
+2026-07-21 柚子饮料
+    expenses:drink:water                                            4.00 CNY
+    assets:wallet:yuebao
+
+2026-07-21 奶茶
+    expenses:drink:milktea                                          9.90 CNY
+    assets:wallet:yuebao
+
+2026-07-21 余额宝利息收益汇总
+    assets:wallet:yuebao                                            0.05 CNY
+    income:invest:interest
+
+2026-07-22 出差住宿：住宿房费
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:hotel                                                600.00 CNY
+    assets:bank:ningbo
+
+2026-07-22 红富士拿铁
+    expenses:drink:coffee                                          12.00 CNY
+    assets:wallet:yuebao
+
+2026-07-22 面包
+    expenses:food:bread                                             8.00 CNY
+    assets:wallet:yuebao
+
+2026-07-22 午饭
+    expenses:food:lunch                                            13.00 CNY
+    assets:wallet:yuebao
+
+2026-07-22 晚饭
+    expenses:food:dinner                                           19.00 CNY
+    assets:wallet:yuebao
+
+2026-07-22 西瓜
+    expenses:food:fruit                                             5.00 CNY
+    assets:bank:ningbo
+
+2026-07-22 零食
+    expenses:food:snack                                             7.50 CNY
+    assets:wallet:yuebao
+
+2026-07-22 余额宝利息收益汇总
+    assets:wallet:yuebao                                            0.05 CNY
+    income:invest:interest
+
+2026-07-23 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.64 CNY
+    assets:bank:ningbo
+
+2026-07-23 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:wallet:yuebao
+
+2026-07-23 晚饭
+    expenses:food:dinner                                            5.50 CNY
+    assets:bank:ningbo
+
+2026-07-23 冰红茶x2
+    expenses:drink:water                                            7.00 CNY
+    assets:bank:ningbo
+
+2026-07-23 葡萄
+    expenses:food:fruit                                             5.50 CNY
+    assets:wallet:yuebao
+
+2026-07-23 面包
+    expenses:food:bread                                            14.00 CNY
+    assets:wallet:yuebao
+
+2026-07-23 营养快线
+    expenses:drink:water                                            5.00 CNY
+    assets:wallet:yuebao
+
+2026-07-23 可乐+茉莉花茶
+    expenses:drink:water                                            7.00 CNY
+    assets:wallet:yuebao
+
+2026-07-23 余额宝利息收益汇总
+    assets:wallet:yuebao                                            0.05 CNY
+    income:invest:interest
+
+2026-07-24 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.20 CNY
+    assets:bank:ningbo
+
+2026-07-24 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           8.00 CNY
+    assets:bank:ningbo
+
+2026-07-24 午饭
+    expenses:food:lunch                                            15.00 CNY
+    assets:bank:ningbo
+
+2026-07-24 晚饭
+    expenses:food:dinner                                            8.00 CNY
+    assets:bank:ningbo
+
+2026-07-24 冰糖雪梨
+    expenses:drink:water                                            5.00 CNY
+    assets:bank:ningbo
+
+2026-07-24 茉莉牛奶
+    expenses:drink:milk                                             3.50 CNY
+    assets:wallet:yuebao
+
+2026-07-24 葡萄
+    expenses:food:fruit                                             4.00 CNY
+    assets:wallet:yuebao
+
+2026-07-24 白兰青提美式
+    expenses:drink:coffee                                           8.90 CNY
+    assets:bank:ningbo
+
+2026-07-24 零食
+    expenses:food:snack                                            16.00 CNY
+    income:discount                                                -0.31 CNY
+    assets:wallet:yuebao
+
+2026-07-24 余额宝利息收益汇总
+    assets:wallet:yuebao                                            0.05 CNY
+    income:invest:interest
+
+2026-07-25 零食
+    expenses:food:snack                                             8.50 CNY
+    assets:wallet:yuebao
+
+2026-07-25 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.90 CNY
+    assets:bank:ningbo
+
+2026-07-25 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:wallet:yuebao
+
+2026-07-25 晚饭
+    expenses:food:dinner                                           19.00 CNY
+    assets:wallet:yuebao
+
+2026-07-25 葡萄
+    expenses:food:fruit                                             6.00 CNY
+    assets:wallet:yuebao
+
+2026-07-25 瓜子
+    expenses:food:snack                                             8.00 CNY
+    assets:wallet:yuebao
+
+2026-07-25 可乐
+    expenses:drink:water                                            4.00 CNY
+    assets:wallet:yuebao
+
+2026-07-25 余额宝利息收益汇总
+    assets:wallet:yuebao                                            0.05 CNY
+    income:invest:interest
+
+2026-07-26 奶茶
+    expenses:drink:milktea                                          9.52 CNY
+    assets:bank:ningbo
+
+2026-07-26 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-07-26 卤菜
+    expenses:food:snack                                            11.00 CNY
+    assets:wallet:yuebao
+
+2026-07-26 面包
+    expenses:food:bread                                             9.00 CNY
+    assets:wallet:yuebao
+
+2026-07-26 酸奶
+    expenses:drink:milk                                             3.50 CNY
+    assets:wallet:yuebao
+
+2026-07-26 余额宝转到宁波银行
+    assets:bank:ningbo                                           1926.05 CNY
+    assets:wallet:yuebao
+
+2026-07-27 午饭
+    expenses:food:lunch                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-27 出差住宿：住宿房费
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:hotel                                                600.00 CNY
+    assets:bank:ningbo
+
+2026-07-27 红富士拿铁
+    expenses:drink:coffee                                          11.00 CNY
+    assets:bank:ningbo
+
+2026-07-27 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.86 CNY
+    assets:bank:ningbo
+
+2026-07-27 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.84 CNY
+    assets:bank:ningbo
+
+2026-07-27 卤菜
+    expenses:food:snack                                            14.50 CNY
+    assets:bank:ningbo
+
+2026-07-27 出差购物：劳保鞋
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:shopping:clothing                                     70.00 CNY
+    assets:bank:ningbo
+
+2026-07-27 缝补裤子
+    expenses:shopping:clothing                                      2.00 CNY
+    assets:bank:ningbo
+
+2026-07-28 广电话费
+    expenses:phone:bill                                            30.00 CNY
+    assets:bank:ningbo
+
+2026-07-28 联通话费
+    expenses:phone:bill                                            50.00 CNY
+    income:discount                                                -0.10 CNY
+    assets:bank:ningbo
+
+2026-07-28 房费订金
+    expenses:hotel                                                200.00 CNY
+    assets:bank:ningbo
+
+2026-07-28 房费订金退还
+    assets:wallet:wechat                                          200.00 CNY
+    expenses:hotel
+
+2026-07-28 午饭
+    expenses:food:lunch                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-28 云南酸
+    expenses:drink:coffee                                           5.90 CNY
+    assets:bank:ningbo
+
+2026-07-28 葡萄
+    expenses:food:fruit                                             5.00 CNY
+    assets:bank:ningbo
+
+2026-07-28 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           6.20 CNY
+    assets:bank:ningbo
+
+2026-07-28 葡萄
+    expenses:food:fruit                                             5.00 CNY
+    assets:bank:ningbo
+
+2026-07-28 面包
+    expenses:food:bread                                             9.00 CNY
+    assets:bank:ningbo
+
+2026-07-29 出差打车：宾馆到现场（补车费）
+    expenses:traffic:taxi                                           5.00 CNY
+    assets:wallet:wechat
+
+2026-07-29 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.64 CNY
+    assets:wallet:wechat
+
+2026-07-29 出差打车：现场到宾馆
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           5.90 CNY
+    assets:wallet:wechat
+
+2026-07-29 出差购物：反光衣+安全帽1套
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:shopping:clothing                                     15.00 CNY
+    assets:wallet:wechat
+
+2026-07-29 水
+    expenses:drink:water                                           12.50 CNY
+    assets:bank:ningbo
+
+2026-07-29 零食
+    expenses:food:snack                                             7.50 CNY
+    assets:bank:ningbo
+
+2026-07-30 出差打车：宾馆到现场
+    ; :business:deyang
+    ; :reimbursed:
+    expenses:traffic:taxi                                           7.29 CNY
+    assets:wallet:wechat
+
+2026-07-30 午饭
+    expenses:food:lunch                                            12.00 CNY
+    assets:bank:ningbo
+
+2026-07-30 茶饮料
+    expenses:drink:tea                                             20.00 CNY
+    assets:wallet:wechat
+
+2026-07-30 葡萄
+    expenses:food:fruit                                             5.00 CNY
+    assets:bank:ningbo
+
+2026-07-30 雨伞
+    expenses:shopping:grocery                                      25.00 CNY
+    assets:bank:ningbo
+
+2026-07-30 晚饭
+    expenses:food:dinner                                           24.00 CNY
+    assets:bank:ningbo
+
+2026-07-30 零食
+    expenses:food:snack                                            14.00 CNY
+    assets:bank:ningbo
+
+2026-07-31 茶饮料
+    expenses:drink:tea                                             10.00 CNY
+    assets:bank:ningbo
+
+2026-07-31 迅雷会员
+    ; :service:membership
+    expenses:digital                                                1.00 CNY
+    assets:bank:ningbo
+
+2026-07-31 晚饭
+    expenses:food:dinner                                            8.00 CNY
+    assets:bank:ningbo
+
+2026-07-31 奶茶
+    expenses:drink:milktea                                         11.90 CNY
+    assets:wallet:wechat
+
+2026-07-31 葡萄
+    expenses:food:fruit                                             5.00 CNY
+    assets:bank:ningbo
+
+2026-07-31 零食
+    expenses:food:snack                                            23.50 CNY
+    income:discount                                                -0.15 CNY
+    assets:bank:ningbo
