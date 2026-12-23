@@ -557,3 +557,24 @@
     ; :occasion:
     expenses:traffic:bus                                           50.00 CNY
     assets:bank:ningbo
+
+2026-12-23 午饭
+    expenses:food:lunch                                            21.50 CNY
+    assets:bank:ningbo
+
+2026-12-23 晚饭
+    expenses:food:dinner                                           24.80 CNY
+    assets:bank:ningbo
+
+2026-12-23 出差机票：上海虹桥t2 - 成都天府t2
+    ; :business:deyang
+    expenses:traffic:flight                                       995.00 CNY
+    assets:bank:ningbo
+
+2026-12-23 烧烤
+    expenses:food:bbq                                              26.50 CNY
+    assets:bank:ningbo
+
+2026-12-23 农夫山泉茉莉花茶+肉松棒
+    expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
