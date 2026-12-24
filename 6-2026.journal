@@ -82,7 +82,7 @@
     expenses:home:electricity                                      20.08 CNY
     assets:bank:nongye
 
-2026-06-04 网购: 特恩斯剪刀+水果刀
+2026-06-04 网购：特恩斯剪刀+水果刀
     ; :online:tb
     expenses:shopping:homeware                                     15.33 CNY
     assets:bank:nongye
@@ -105,7 +105,7 @@
     income:discount                                                -0.58 CNY
     assets:bank:ningbo
 
-2026-06-05 网购(药): 尿素乳膏
+2026-06-05 网购：尿素乳膏
     ; :online:tb
     expenses:shopping:medicine                                      2.54 CNY
     assets:bank:ningbo
@@ -154,7 +154,7 @@
     expenses:food:snack                                             6.60 CNY
     assets:bank:ningbo
 
-2026-06-08 高铁: 候补端午返程车票
+2026-06-08 高铁：候补端午返程车票
     expenses:traffic:train                                        220.00 CNY
     assets:bank:ningbo
 
@@ -170,7 +170,7 @@
     expenses:home:rent                                           1200.00 CNY
     assets:bank:ningbo
 
-2026-06-10 7月房租
+2026-06-10 电费
     expenses:home:electricity                                      20.08 CNY
     assets:bank:ningbo
 
@@ -200,12 +200,12 @@
     income:discount                                                -0.75 CNY
     assets:bank:ningbo
 
-2026-06-12 网购: 厨房防烫夹
+2026-06-12 网购：厨房防烫夹
     ; :online:dy
     expenses:shopping:homeware                                      0.01 CNY
     assets:bank:nongye
 
-2026-06-12 网购: 胡桃木单人碗
+2026-06-12 网购：胡桃木单人碗
     ; :online:dy
     expenses:shopping:homeware                                      0.01 CNY
     assets:bank:nongye
@@ -220,7 +220,7 @@
     assets:bank:ningbo
 
 2026-06-12 晚饭
-    expenses:food:lunch                                            16.90 CNY
+    expenses:food:dinner                                           16.90 CNY
     assets:bank:ningbo
 
 2026-06-12 生椰拿铁
@@ -274,9 +274,9 @@
 
 2026-06-15  5月工资
     assets:bank:ningbo                                          11033.40 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                     186.60 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                  186.60 CNY
     income:work:salary
 
 2026-06-15  西瓜
@@ -336,23 +336,23 @@
     expenses:food:snack                                             7.50 CNY
     assets:bank:ningbo
 
-2026-06-18 高铁: 端午回家车票改签退费
+2026-06-18 高铁：端午回家车票改签退费
     assets:bank:nongye                                            217.50 CNY
     expenses:traffic:train
 
-2026-06-18 高铁: 端午回家车票改签付费
+2026-06-18 高铁：端午回家车票改签付费
     expenses:traffic:train                                        228.47 CNY
     assets:bank:ningbo
 
-2026-06-18 打车: 温州南-桥下
+2026-06-18 打车：温州南 - 桥下
     expenses:traffic:taxi                                          39.29 CNY
     assets:bank:ningbo
 
-2026-06-18 高速费: 温州南-桥下
+2026-06-18 高速费：温州南 - 桥下
     expenses:traffic:toll                                          12.00 CNY
     assets:bank:nongye
 
-2026-06-18 公交: 桥下-坑口
+2026-06-18 公交：桥下 - 坑口
     expenses:traffic:bus                                            3.00 CNY
     assets:bank:nongye
 
@@ -360,7 +360,7 @@
     expenses:shopping:grocery                                     121.55 CNY
     assets:bank:ningbo
 
-2026-06-18 一鸣
+2026-06-18 一鸣（直接购买）
     expenses:drink:milk                                            14.00 CNY
     assets:bank:ningbo
 
@@ -376,9 +376,9 @@
     expenses:food:snack                                             9.00 CNY
     assets:bank:ningbo
 
-2026-06-19 母亲节红包
+2026-06-19 端午节红包
     ; :person:mother
-    ; :occasion:mothers-day
+    ; :occasion:dragon-boat
     expenses:gifts                                                200.00 CNY
     assets:bank:ningbo
 
@@ -396,7 +396,7 @@
     expenses:gifts                                                200.00 CNY
     assets:bank:ningbo
 
-2026-06-21 公交: 坑口-桥下
+2026-06-21 公交：坑口 - 桥下
     expenses:traffic:bus                                            3.00 CNY
     assets:bank:nongye
 
@@ -404,7 +404,7 @@
     expenses:drink:tea                                              5.00 CNY
     assets:bank:ningbo
 
-2026-06-21 打车: 桥下-温州南
+2026-06-21 打车：桥下 - 温州南
     expenses:traffic:taxi                                          56.00 CNY
     income:discount                                               -15.00 CNY
     assets:bank:ningbo
@@ -417,11 +417,11 @@
     expenses:food:fruit                                             5.80 CNY
     assets:bank:nongye
 ;
-2026-06-21 地铁: 松江站-九亭
+2026-06-21 地铁：松江站 - 九亭
     expenses:traffic:metro                                          4.00 CNY
     assets:bank:nongye
 
-2026-06-21 公交: 九亭地铁-松沪苑
+2026-06-21 公交：九亭地铁 - 松沪苑
     expenses:traffic:bus                                            1.00 CNY
     assets:bank:nongye
 
@@ -465,7 +465,7 @@
     income:discount                                                -0.30 CNY
 
 2026-06-23 水果
-    expenses:food:dinner                                            6.70 CNY
+    expenses:food:fruit                                             6.70 CNY
     assets:bank:nongye
 
 2026-06-23 零食

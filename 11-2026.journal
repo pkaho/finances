@@ -27,7 +27,7 @@
     assets:bank:ningbo
 
 2026-11-02 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           10.00 CNY
     assets:bank:ningbo
 
@@ -48,12 +48,12 @@
     expenses:traffic:flight                                      1140.00 CNY
     assets:bank:ningbo
 
-2026-11-04 出差动车：成都东-什邡西
+2026-11-04 出差动车：成都东 - 什邡西
     ; :business:deyang
     expenses:traffic:train                                         30.00 CNY
     assets:bank:ningbo
 
-2026-11-04 出差打车：松沪苑-上海浦东T2
+2026-11-04 出差打车：松沪苑 - 上海浦东t2
     ; :business:deyang
     expenses:traffic:taxi                                          60.00 CNY
     assets:bank:ningbo
@@ -91,7 +91,7 @@
     expenses:food:bread                                            11.00 CNY
     assets:bank:ningbo
 
-2026-11-05 出差打车：现场到宾馆
+2026-11-05 出差打车：现场 - 宾馆
     ; :business:deyang
     expenses:traffic:taxi                                           6.87 CNY
     assets:bank:ningbo
@@ -128,11 +128,11 @@
     expenses:food:dinner                                            9.00 CNY
     assets:bank:ningbo
 
-2026-11-06 奶茶饮料
+2026-11-06 瓶装奶茶（阿萨姆）
     expenses:drink:water                                            9.00 CNY
     assets:bank:ningbo
 
-2026-11-06 出差打车：宾馆到现场
+2026-11-06 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.54 CNY
     assets:bank:ningbo
@@ -153,12 +153,12 @@
     expenses:food:bread                                             5.00 CNY
     assets:bank:ningbo
 
-2026-11-07 出差打车：宾馆到现场
+2026-11-07 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           7.90 CNY
     assets:bank:ningbo
 
-2026-11-07 出差打车：现场到宾馆
+2026-11-07 出差打车：现场 - 宾馆
     ; :business:deyang
     expenses:traffic:taxi                                           6.34 CNY
     assets:bank:ningbo
@@ -171,7 +171,7 @@
     expenses:food:dinner                                            9.00 CNY
     assets:bank:ningbo
 
-2026-11-07 奶茶饮料
+2026-11-07 瓶装奶茶（阿萨姆）
     expenses:drink:water                                            3.50 CNY
     assets:bank:ningbo
 
@@ -207,7 +207,7 @@
     expenses:drink:water                                            4.43 CNY
     assets:bank:ningbo
 
-2026-11-09 出差打车：宾馆到现场
+2026-11-09 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.70 CNY
     assets:bank:ningbo
@@ -229,7 +229,7 @@
     expenses:food:snack                                             9.00 CNY
     assets:bank:ningbo
 
-2026-11-10 出差打车：宾馆到现场
+2026-11-10 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           8.48 CNY
     assets:bank:ningbo
@@ -254,14 +254,14 @@
     assets:bank:ningbo
 
 2026-11-11 午饭
-    expenses:food:dinner                                           15.00 CNY
+    expenses:food:lunch                                            15.00 CNY
     assets:bank:ningbo
 
 2026-11-11 晚饭
     expenses:food:dinner                                           11.00 CNY
     assets:bank:ningbo
 
-2026-11-11 出差打车：宾馆到现场
+2026-11-11 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           8.00 CNY
     assets:bank:ningbo
@@ -286,7 +286,7 @@
     expenses:food:dinner                                           25.00 CNY
     assets:bank:ningbo
 
-2026-11-12 出差打车：宾馆到现场
+2026-11-12 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           8.01 CNY
     assets:bank:ningbo
@@ -316,7 +316,7 @@
     expenses:food:dinner                                           29.00 CNY
     assets:bank:ningbo
 
-2026-11-13 出差打车：宾馆到现场
+2026-11-13 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           7.90 CNY
     assets:bank:ningbo
@@ -337,9 +337,9 @@
 
 2026-11-13 10月工资
     assets:bank:ningbo                                          14058.32 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                     561.68 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                  561.68 CNY
     income:work:salary
 
 2026-11-14 午饭
@@ -350,18 +350,18 @@
     expenses:food:dinner                                           26.00 CNY
     assets:bank:ningbo
 
-2026-11-14 出差打车：宾馆到现场
+2026-11-14 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           7.95 CNY
     assets:bank:ningbo
 
-2026-11-14 出差打车：现场到宾馆
+2026-11-14 出差打车：现场 - 宾馆
     ; :business:deyang
     expenses:traffic:taxi                                           7.90 CNY
     assets:bank:ningbo
 
 2026-11-14 东方树叶
-    expenses:drink:water                                            7.00 CNY
+    expenses:drink:tea                                              7.00 CNY
     assets:bank:ningbo
 
 2026-11-14 烤肠
@@ -386,7 +386,7 @@
     expenses:food:bread                                            13.00 CNY
     assets:bank:ningbo
 
-2026-11-15 出差打车：宾馆到现场
+2026-11-15 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.16 CNY
     assets:bank:ningbo
@@ -415,13 +415,13 @@
     expenses:food:dinner                                           19.00 CNY
     assets:bank:ningbo
 
-2026-11-16 出差打车：宾馆到现场
+2026-11-16 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.50 CNY
     assets:bank:ningbo
 
 2026-11-16 东方树叶茉莉花茶
-    expenses:drink:water                                            7.00 CNY
+    expenses:drink:tea                                              7.00 CNY
     assets:bank:ningbo
 
 2026-11-16 烤肠+茉莉蜜茶*3
@@ -445,13 +445,13 @@
     expenses:food:dinner                                           25.00 CNY
     assets:bank:ningbo
 
-2026-11-17 出差打车：宾馆到现场
+2026-11-17 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.51 CNY
     assets:bank:ningbo
 
 2026-11-17 东方树叶绿茶
-    expenses:drink:water                                            5.00 CNY
+    expenses:drink:tea                                              5.00 CNY
     assets:bank:ningbo
 
 2026-11-17 面包
@@ -470,7 +470,7 @@
     expenses:food:dinner                                           16.00 CNY
     assets:bank:ningbo
 
-2026-11-18 出差打车：宾馆到现场
+2026-11-18 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           7.90 CNY
     assets:bank:ningbo
@@ -483,7 +483,7 @@
     expenses:food:dinner                                           13.00 CNY
     assets:bank:ningbo
 
-2026-11-19 出差打车：宾馆到现场
+2026-11-19 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.33 CNY
     assets:bank:ningbo
@@ -497,7 +497,7 @@
     expenses:hotel                                                600.00 CNY
     assets:bank:ningbo
 
-2026-11-20 出差打车：宾馆到现场
+2026-11-20 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.51 CNY
     assets:bank:ningbo
@@ -531,14 +531,14 @@
     assets:bank:ningbo
 
 2026-11-21 东方树叶茉莉绿茶
-    expenses:drink:water                                           14.00 CNY
+    expenses:drink:tea                                             14.00 CNY
     assets:bank:ningbo
 
 2026-11-21 面包
     expenses:food:bread                                             6.00 CNY
     assets:bank:ningbo
 
-2026-11-22 出差打车：宾馆到现场
+2026-11-22 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.70 CNY
     assets:bank:ningbo
@@ -571,7 +571,7 @@
     expenses:food:snack                                            10.50 CNY
     assets:bank:ningbo
 
-2026-11-24 出差打车：宾馆到现场
+2026-11-24 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.79 CNY
     assets:bank:ningbo
@@ -597,7 +597,7 @@
     expenses:food:snack                                            11.50 CNY
     assets:bank:ningbo
 
-2026-11-25 出差打车：宾馆到现场
+2026-11-25 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           8.00 CNY
     assets:bank:ningbo
@@ -618,7 +618,7 @@
     expenses:entertainment:games                                    1.00 CNY
     assets:bank:ningbo
 
-2026-11-26 出差打车：宾馆到现场
+2026-11-26 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           5.98 CNY
     assets:bank:ningbo
@@ -643,7 +643,7 @@
     expenses:food:snack                                             6.90 CNY
     assets:bank:ningbo
 
-2026-11-27 出差打车：宾馆到现场
+2026-11-27 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.90 CNY
     assets:bank:ningbo
@@ -677,7 +677,7 @@
     expenses:food:snack                                            21.48 CNY
     assets:bank:ningbo
 
-2026-11-29 出差打车：宾馆到现场
+2026-11-29 出差打车：宾馆 - 现场
     ; :business:deyang
     expenses:traffic:taxi                                           6.90 CNY
     assets:bank:ningbo
@@ -712,7 +712,7 @@
     expenses:hotel                                                195.55 CNY
     assets:bank:ningbo
 
-2026-11-30 出差打车：宾馆到什邡西
+2026-11-30 出差打车：宾馆 - 什邡西
     ; :business:deyang
     expenses:traffic:taxi                                          16.30 CNY
     assets:bank:ningbo

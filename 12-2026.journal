@@ -78,7 +78,7 @@
     expenses:food:dinner                                           19.00 CNY
     assets:bank:ningbo
 
-2026-12-03 奶茶饮料
+2026-12-03 瓶装奶茶（阿萨姆）
     expenses:drink:water                                            6.00 CNY
     assets:bank:ningbo
 
@@ -118,7 +118,7 @@
     assets:bank:ningbo
 
 2026-12-04 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           50.00 CNY
     assets:bank:ningbo
 
@@ -159,7 +159,7 @@
     expenses:food:lunch                                            16.00 CNY
     assets:bank:ningbo
 
-2026-12-06 奶茶饮料
+2026-12-06 瓶装奶茶（阿萨姆）
     expenses:drink:water                                            3.00 CNY
     assets:bank:ningbo
 
@@ -237,7 +237,7 @@
     expenses:home:electricity                                      50.20 CNY
     assets:wallet:wechat
 
-2026-12-09 房租(11.11-12.11)
+2026-12-09 房租(12.11-2027.1.11)
     expenses:home:rent                                           1200.00 CNY
     assets:bank:ningbo
 
@@ -408,11 +408,11 @@
     expenses:food:lunch                                            17.50 CNY
     assets:bank:ningbo
 
-2026-12-15 10月工资
+2026-12-15 11月工资
     assets:bank:ningbo                                          13808.00 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                     812.00 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                  812.00 CNY
     income:work:salary
 
 2026-12-15 烧烤
@@ -554,7 +554,7 @@
     assets:bank:ningbo
 
 2026-12-22 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           50.00 CNY
     assets:bank:ningbo
 
@@ -577,4 +577,41 @@
 
 2026-12-23 农夫山泉茉莉花茶+肉松棒
     expenses:food:snack                                             7.00 CNY
+    assets:bank:ningbo
+
+2026-12-24 出差打车：松沪苑 - 上海虹桥t2
+    ; :business:deyang
+    expenses:traffic:taxi                                          40.20 CNY
+    assets:wallet:wechat
+
+2026-12-24 出差打车：成都天府t2 - 成都东
+    ; :business:deyang
+    expenses:traffic:taxi                                         127.23 CNY
+    assets:wallet:wechat
+
+2026-12-24 出差动车：成都东 - 什邡西
+    ; :business:deyang
+    expenses:traffic:train                                         29.49 CNY
+    assets:bank:ningbo
+
+2026-12-24 出差打车：什邡西 - 宾馆
+    ; :business:deyang
+    expenses:traffic:taxi                                          37.10 CNY
+    assets:wallet:wechat
+
+2026-12-24 出差住宿：住宿房费
+    ; :business:deyang
+    expenses:hotel                                                500.00 CNY
+    assets:bank:ningbo
+
+2026-12-24 晚饭
+    expenses:food:dinner                                           10.00 CNY
+    assets:wallet:wechat
+
+2026-12-24 兵立王奶茶充值
+    expenses:drink:milktea                                        30.00 CNY
+    assets:wallet:wechat
+
+2026-12-24 零食
+    expenses:food:snack                                            13.90 CNY
     assets:bank:ningbo

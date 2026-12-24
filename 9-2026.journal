@@ -94,7 +94,7 @@
     assets:bank:ningbo
 
 2026-09-04 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -246,11 +246,11 @@
     assets:bank:ningbo
 
 2026-09-11 烧烤
-    expenses:food:dinner                                           58.00 CNY
+    expenses:food:bbq                                              58.00 CNY
     assets:bank:ningbo
 
 2026-09-11 西瓜
-    expenses:food:dinner                                           12.80 CNY
+    expenses:food:fruit                                            12.80 CNY
     assets:bank:ningbo
 
 2026-09-12 午饭
@@ -283,7 +283,7 @@
 
 2026-09-13 退还
     assets:wallet:yuebao                                           22.00 CNY
-    income:transfer:in
+    expenses:drink:coffee                                          -22.00 CNY
 
 2026-09-14 烧烤
     expenses:food:bbq                                              24.99 CNY
@@ -323,9 +323,9 @@
 
 2026-09-15 8月工资
     assets:bank:ningbo                                          14376.40 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                     243.60 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                  243.60 CNY
     income:work:salary
 
 2026-09-15 水果
@@ -341,7 +341,7 @@
     assets:bank:ningbo
 
 2026-09-15 电费
-    expenses:home:water                                            50.20 CNY
+    expenses:home:electricity                                      50.20 CNY
     assets:bank:ningbo
 
 2026-09-15 给老妈转账
@@ -373,12 +373,12 @@
     expenses:drink:milktea                                         16.10 CNY
     assets:bank:ningbo
 
-2026-09-17 动车：上海到温州（国庆回家）
+2026-09-17 动车：上海 - 温州（国庆回家）
     expenses:traffic:train                                        188.50 CNY
     assets:bank:ningbo
 
 2026-09-17 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -439,7 +439,7 @@
     assets:bank:ningbo
 
 2026-09-19 晚饭
-    expenses:food:snack                                            15.40 CNY
+    expenses:food:dinner                                           15.40 CNY
     assets:bank:ningbo
 
 2026-09-19 宁波银行转到余利宝
@@ -456,7 +456,7 @@
     assets:bank:ningbo
 
 2026-09-20 晚饭
-    expenses:food:snack                                            16.00 CNY
+    expenses:food:dinner                                           16.00 CNY
     assets:bank:ningbo
 
 2026-09-20 柚见倾心
@@ -546,7 +546,7 @@
     assets:bank:ningbo
 
 2026-09-24 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -597,7 +597,7 @@
     expenses:food:fruit                                            14.90 CNY
     assets:bank:ningbo
 
-2026-09-27 动车：温州-上海（国庆返程）
+2026-09-27 动车：温州 - 上海（国庆返程）
     expenses:traffic:train                                        269.00 CNY
     assets:bank:ningbo
 
@@ -620,7 +620,7 @@
 
 2026-09-28 德阳出差报销到账（2026.07.02-2026.08.07）
     assets:bank:ningbo                                          12775.04 CNY
-    income:transfer:in
+    income:reimburse                                            -12775.04 CNY
 
 2026-09-28 宁波银行转到余利宝
     assets:invest:yulibao                                        2775.00 CNY
@@ -654,7 +654,7 @@
     expenses:shopping:grocery                                      49.00 CNY
     assets:bank:ningbo
 
-2026-09-30 打车: 淞沪苑到虹桥
+2026-09-30 打车：松沪苑 - 虹桥
     expenses:traffic:taxi                                          47.00 CNY
     income:discount                                                -7.00 CNY
     assets:bank:ningbo
@@ -667,11 +667,11 @@
     expenses:drink:water                                            8.00 CNY
     assets:bank:ningbo
 
-2026-09-30 打车: 温州南到桥下
+2026-09-30 打车：温州南 - 桥下
     expenses:traffic:taxi                                          36.96 CNY
     assets:bank:ningbo
 
-2026-09-30 公交：桥下-坑口
+2026-09-30 公交：桥下 - 坑口
     expenses:traffic:bus                                            3.00 CNY
     assets:wallet:yuebao
 
@@ -691,15 +691,18 @@
     expenses:drink:coffee                                          15.90 CNY
     assets:bank:ningbo
 
-2026-09-30 一鸣会员卡剩余金额
+2026-09-30 一鸣会员卡余额（期初）
+    ; :prepaid:yiming
     assets:digital:yiming                                          14.00 CNY
     equity:opening
 
-2026-09-30 一鸣充值
+2026-09-30 一鸣会员卡充值
+    ; :prepaid:yiming
     ; :service:membership
     assets:digital:yiming                                          20.00 CNY
     assets:bank:ningbo
 
-2026-09-30 生椰牛奶+红枣牛奶
-    expenses:shopping:grocery                                      28.50 CNY
+2026-09-30 一鸣会员卡消费：生椰牛奶+红枣牛奶
+    ; :prepaid:yiming
+    expenses:drink:milk                                            28.50 CNY
     assets:digital:yiming

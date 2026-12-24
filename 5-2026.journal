@@ -184,7 +184,7 @@
     expenses:food:dinner                                           16.00 CNY
     assets:wallet:alipay
 
-2026-05-12 网购: 瑜伽垫
+2026-05-12 网购：瑜伽垫
     ; :online:pdd
     expenses:shopping:homeware                                     11.90 CNY
     assets:bank:nongye
@@ -233,7 +233,7 @@
     expenses:food:lunch                                            17.00 CNY
     assets:bank:nongye
 
-2026-05-14 三德利乌龙茶
+2026-05-14 三得利乌龙茶
     expenses:drink:tea                                              5.00 CNY
     assets:wallet:alipay
 
@@ -241,7 +241,7 @@
     expenses:food:fruit                                            14.50 CNY
     assets:bank:nongye
 
-2026-05-14 网购: 小鹿妈妈PTFE牙线
+2026-05-14 网购：小鹿妈妈PTFE牙线
     ; :online:pdd
     expenses:shopping:toiletries                                   14.80 CNY
     assets:bank:nongye
@@ -287,7 +287,7 @@
     assets:bank:nongye
 
 2026-05-15 零食：零食很忙
-    expenses:shopping:grocery                                      30.63 CNY
+    expenses:food:snack                                            30.63 CNY
     assets:bank:nongye
 
 2026-05-15 美团小黄车月卡
@@ -296,9 +296,9 @@
 
 2026-05-15 4月工资
     assets:bank:ningbo                                           7435.58 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                      75.33 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                   75.33 CNY
     income:work:salary
 
 2026-05-15 给老妈转账
@@ -322,12 +322,12 @@
     expenses:food:dinner                                           28.10 CNY
     assets:bank:nongye
 
-2026-05-16 网购: 高硼硅玻璃碗
+2026-05-16 网购：高硼硅玻璃碗
     ; :online:pdd
     expenses:shopping:homeware                                     11.90 CNY
     assets:bank:nongye
 
-2026-05-16 网购: 宿舍用锅
+2026-05-16 网购：宿舍用锅
     ; :online:pdd
     expenses:shopping:homeware                                     52.90 CNY
     assets:bank:nongye
@@ -336,7 +336,7 @@
     expenses:shopping:grocery                                      10.00 CNY
     assets:bank:nongye
 
-2026-05-16 网购: AXE洗洁精
+2026-05-16 网购：AXE洗洁精
     ; :online:pdd
     expenses:shopping:homeware                                      8.85 CNY
     assets:bank:nongye
@@ -365,12 +365,12 @@
     expenses:drink:milktea                                         12.10 CNY
     assets:bank:nongye
 
-2026-05-18 网购: 花王essential洗发水
+2026-05-18 网购：花王essential洗发水
     ; :online:pdd
     expenses:shopping:toiletries                                   46.00 CNY
     assets:bank:nongye
 
-2026-05-18 网购: 狮王牙膏
+2026-05-18 网购：狮王牙膏
     ; :online:tb
     expenses:shopping:toiletries                                   11.90 CNY
     assets:bank:nongye
@@ -419,7 +419,7 @@
     expenses:food:snack                                             7.00 CNY
     assets:bank:nongye
 
-2026-05-19 网购: 香皂磁吸架
+2026-05-19 网购：香皂磁吸架
     ; :online:pdd
     expenses:shopping:toiletries                                    5.74 CNY
     assets:bank:nongye
@@ -498,16 +498,16 @@
     assets:bank:nongye
 
 2026-05-22 零食
-    expenses:shopping:grocery                                       9.50 CNY
+    expenses:food:snack                                             9.50 CNY
     assets:bank:nongye
 
-2026-05-22 网购: 特恩斯(teens)厨房剪刀
+2026-05-22 网购：特恩斯(teens)厨房剪刀
     ; :online:pdd
     expenses:shopping:homeware                                     11.93 CNY
     assets:bank:nongye
 
 2026-05-22 零食：零食很忙
-    expenses:shopping:grocery                                      27.58 CNY
+    expenses:food:snack                                            27.58 CNY
     assets:bank:nongye
 
 2026-05-23 基金收益汇总
@@ -547,7 +547,7 @@
     expenses:food:lunch                                            26.40 CNY
     assets:bank:nongye
 
-2026-05-24 网购: 肥猫生日礼物(充电宝)+澳雪沐浴露+凑单衣服
+2026-05-24 网购：肥猫生日礼物(充电宝)+澳雪沐浴露+凑单衣服
     ; :online:tb
     ; :person:second-sister
     ; :occasion:birthday
@@ -558,7 +558,7 @@
 
 2026-05-24 凑单衣服返回
     assets:wallet:wechat                                          147.00 CNY
-    income:transfer:in
+    expenses:shopping:clothing                                    -147.00 CNY
 
 2026-05-24 桃子
     expenses:food:fruit                                             5.00 CNY
@@ -568,7 +568,7 @@
     expenses:drink:tea                                              5.00 CNY
     assets:bank:nongye
 
-2026-05-24 网购: 一次性筷子
+2026-05-24 网购：一次性筷子
     ; :online:pdd
     expenses:shopping:homeware                                      8.90 CNY
     assets:bank:nongye
@@ -581,7 +581,7 @@
     expenses:food:fruit                                            19.19 CNY
     assets:bank:nongye
 
-2026-05-24 网购: 沐浴球
+2026-05-24 网购：沐浴球
     ; :online:pdd
     expenses:shopping:toiletries                                   11.40 CNY
     assets:bank:nongye
@@ -618,7 +618,7 @@
     expenses:food:lunch                                            18.10 CNY
     assets:bank:nongye
 
-2026-05-26 网购: 手持风扇
+2026-05-26 网购：手持风扇
     ; :online:pdd
     expenses:shopping:electronics                                  23.99 CNY
     assets:bank:nongye
@@ -692,7 +692,7 @@
     assets:bank:nongye
 
 2026-05-30 零食
-    expenses:shopping:grocery                                      32.71 CNY
+    expenses:food:snack                                            32.71 CNY
     assets:bank:nongye
 
 2026-05-30 茶π

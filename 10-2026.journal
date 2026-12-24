@@ -1,18 +1,18 @@
 2026-10-02 老爸生日转账
-    ; :person:fater
+    ; :person:father
     ; :occasion:birthday
     expenses:gifts                                                500.00 CNY
     assets:bank:ningbo
 
-2026-10-08 公交：坑口-桥下
+2026-10-08 公交：坑口 - 桥下
     expenses:traffic:bus                                            3.00 CNY
     assets:bank:ningbo
 
-2026-10-08 打车: 桥下到温州南
+2026-10-08 打车：桥下 - 温州南
     expenses:traffic:taxi                                          45.10 CNY
     assets:bank:ningbo
 
-2026-10-08 打车：虹桥站到松沪苑
+2026-10-08 打车：虹桥站 - 松沪苑
     expenses:traffic:taxi                                          35.10 CNY
     assets:bank:ningbo
 
@@ -160,7 +160,7 @@
     assets:bank:ningbo
 
 2026-10-14 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -174,9 +174,9 @@
 
 2026-10-15 9月工资
     assets:bank:ningbo                                          14376.40 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                     243.60 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                  243.60 CNY
     income:work:salary
 
 2026-10-15 给老妈转账
@@ -303,7 +303,7 @@
     expenses:food:dinner                                           23.10 CNY
     assets:bank:ningbo
 
-2026-10-20 网购: 飞利浦钻3(HX5171)牙刷头*4
+2026-10-20 网购：飞利浦钻3(HX5171)牙刷头*4
     ; :online:pdd
     expenses:shopping:toiletries                                   16.20 CNY
     assets:bank:ningbo
@@ -357,7 +357,7 @@
     assets:bank:ningbo
 
 2026-10-23 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -373,7 +373,7 @@
     expenses:food:lunch                                             8.00 CNY
     assets:bank:ningbo
 
-2026-10-24 网购: 狮王牙膏
+2026-10-24 网购：狮王牙膏
     ; :online:tb
     expenses:shopping:toiletries                                    7.06 CNY
     assets:bank:ningbo

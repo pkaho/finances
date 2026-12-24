@@ -55,13 +55,13 @@
     expenses:food:dinner                                           13.60 CNY
     assets:bank:ningbo
 
-2026-07-02 出差打车：松沪苑-上海虹桥T2
+2026-07-02 出差打车：松沪苑 - 上海虹桥t2
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                          37.00 CNY
     assets:bank:ningbo
 
-2026-07-02 出差动车：成都东-什邡西
+2026-07-02 出差动车：成都东 - 什邡西
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:train                                         30.00 CNY
@@ -151,13 +151,13 @@
     expenses:shopping:toiletries                                    3.71 CNY
     assets:bank:ningbo
 
-2026-07-06 出差打车：宾馆到现场
+2026-07-06 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.20 CNY
     assets:bank:ningbo
 
-2026-07-06 出差打车：现场到宾馆
+2026-07-06 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.90 CNY
@@ -204,7 +204,7 @@
     expenses:drink:water                                           15.00 CNY
     assets:bank:ningbo
 
-2026-07-08 出差打车：现场回酒店
+2026-07-08 出差打车：现场 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.27 CNY
@@ -223,7 +223,7 @@
     expenses:food:lunch                                            12.00 CNY
     assets:bank:ningbo
 
-2026-07-09 出差打车：酒店到现场
+2026-07-09 出差打车：酒店 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.20 CNY
@@ -233,7 +233,7 @@
     expenses:food:snack                                            10.00 CNY
     assets:bank:ningbo
 
-2026-07-09 出差打车：现场到酒店
+2026-07-09 出差打车：现场 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.90 CNY
@@ -247,7 +247,7 @@
     expenses:drink:milktea                                          9.90 CNY
     assets:bank:ningbo
 
-2026-07-10 出差打车：宾馆到酒店
+2026-07-10 出差打车：宾馆 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.20 CNY
@@ -261,7 +261,7 @@
     expenses:drink:tea                                              5.00 CNY
     assets:bank:ningbo
 
-2026-07-10 出差打车：现场到宾馆
+2026-07-10 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.24 CNY
@@ -352,13 +352,13 @@
     expenses:food:snack                                            12.00 CNY
     assets:bank:ningbo
 
-2026-07-12 出差打车：宾馆到酒店
+2026-07-12 出差打车：宾馆 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.90 CNY
     assets:bank:ningbo
 
-2026-07-12 出差打车：现场到宾馆
+2026-07-12 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.20 CNY
@@ -388,13 +388,13 @@
     expenses:food:dinner                                            9.00 CNY
     assets:bank:ningbo
 
-2026-07-13 出差打车：宾馆到酒店
+2026-07-13 出差打车：宾馆 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.36 CNY
     assets:bank:ningbo
 
-2026-07-13 出差打车：现场到宾馆
+2026-07-13 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.90 CNY
@@ -428,13 +428,13 @@
     expenses:food:lunch                                             9.00 CNY
     assets:bank:ningbo
 
-2026-07-14 出差打车：宾馆到酒店
+2026-07-14 出差打车：宾馆 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.90 CNY
     assets:bank:ningbo
 
-2026-07-14 出差打车：现场到宾馆
+2026-07-14 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.80 CNY
@@ -450,9 +450,9 @@
 
 2026-07-15 6月工资
     assets:bank:ningbo                                          11033.40 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                     186.60 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                  186.60 CNY
     income:work:salary
 
 2026-07-15 奶茶
@@ -505,13 +505,13 @@
     expenses:hotel                                                600.00 CNY
     assets:bank:ningbo
 
-2026-07-17 出差打车：宾馆到酒店
+2026-07-17 出差打车：宾馆 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.74 CNY
     assets:bank:ningbo
 
-2026-07-17 出差打车：现场到宾馆
+2026-07-17 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.90 CNY
@@ -541,7 +541,7 @@
     expenses:drink:water                                            6.00 CNY
     assets:bank:ningbo
 
-2026-07-17 网购: 双氯芬酸钠栓
+2026-07-17 网购：双氯芬酸钠栓
     ; :online:tb
     expenses:shopping:medicine                                      6.20 CNY
     assets:bank:ningbo
@@ -584,7 +584,7 @@
     expenses:drink:water                                            2.00 CNY
     assets:bank:pufa
 
-2026-07-19 打车：快递站到宾馆
+2026-07-19 打车：快递站 - 宾馆
     expenses:traffic:taxi                                           5.90 CNY
     assets:bank:ningbo
 
@@ -641,7 +641,7 @@
     assets:wallet:yuebao                                         2205.89 CNY
     assets:wallet:alipay
 
-2026-07-20 出差打车：现场到宾馆
+2026-07-20 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.90 CNY
@@ -722,7 +722,7 @@
     assets:wallet:yuebao                                            0.05 CNY
     income:invest:interest
 
-2026-07-23 出差打车：宾馆到现场
+2026-07-23 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.64 CNY
@@ -760,13 +760,13 @@
     assets:wallet:yuebao                                            0.05 CNY
     income:invest:interest
 
-2026-07-24 出差打车：宾馆到现场
+2026-07-24 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.20 CNY
     assets:bank:ningbo
 
-2026-07-24 出差打车：现场到宾馆
+2026-07-24 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           8.00 CNY
@@ -809,7 +809,7 @@
     expenses:food:snack                                             8.50 CNY
     assets:wallet:yuebao
 
-2026-07-25 出差打车：宾馆到现场
+2026-07-25 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.90 CNY
@@ -877,13 +877,13 @@
     expenses:drink:coffee                                          11.00 CNY
     assets:bank:ningbo
 
-2026-07-27 出差打车：宾馆到现场
+2026-07-27 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.86 CNY
     assets:bank:ningbo
 
-2026-07-27 出差打车：现场到宾馆
+2026-07-27 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.84 CNY
@@ -932,7 +932,7 @@
     expenses:food:fruit                                             5.00 CNY
     assets:bank:ningbo
 
-2026-07-28 出差打车：宾馆到现场
+2026-07-28 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.20 CNY
@@ -946,17 +946,19 @@
     expenses:food:bread                                             9.00 CNY
     assets:bank:ningbo
 
-2026-07-29 出差打车：宾馆到现场（补车费）
+2026-07-29 出差打车：宾馆 - 现场（补车费）
+    ; :business:deyang
+    ; :reimbursed:
     expenses:traffic:taxi                                           5.00 CNY
     assets:wallet:wechat
 
-2026-07-29 出差打车：宾馆到现场
+2026-07-29 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.64 CNY
     assets:wallet:wechat
 
-2026-07-29 出差打车：现场到宾馆
+2026-07-29 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.90 CNY
@@ -976,7 +978,7 @@
     expenses:food:snack                                             7.50 CNY
     assets:bank:ningbo
 
-2026-07-30 出差打车：宾馆到现场
+2026-07-30 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.29 CNY

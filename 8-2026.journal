@@ -44,7 +44,7 @@
     expenses:food:bread                                             8.00 CNY
     assets:bank:ningbo
 
-2026-08-02 出差打车：宾馆到现场
+2026-08-02 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.93 CNY
@@ -134,19 +134,19 @@
     expenses:food:snack                                             6.00 CNY
     assets:bank:ningbo
 
-2026-08-05 出差打车：宾馆到现场
+2026-08-05 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           6.55 CNY
     assets:wallet:wechat
 
-2026-08-05 出差打车：现场到宾馆
+2026-08-05 出差打车：现场 - 宾馆
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           5.90 CNY
     assets:wallet:wechat
 
-2026-08-05 出差打车：宾馆到现场
+2026-08-05 出差打车：宾馆 - 现场
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                           7.90 CNY
@@ -184,7 +184,7 @@
     expenses:food:fruit                                            20.00 CNY
     assets:bank:ningbo
 
-2026-08-06 打车: 什邡夜市到酒店
+2026-08-06 打车：什邡夜市 - 酒店
     expenses:traffic:taxi                                          23.64 CNY
     assets:bank:ningbo
 
@@ -192,7 +192,7 @@
     expenses:drink:tea                                             11.90 CNY
     assets:bank:ningbo
 
-2026-08-07 打车：酒店到什邡西
+2026-08-07 出差打车：酒店 - 什邡西
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                          26.54 CNY
@@ -204,17 +204,21 @@
     assets:wallet:wechat                                          480.00 CNY
     expenses:hotel
 
-2026-08-07 出差动车：什邡西-成都东
+2026-08-07 出差动车：什邡西 - 成都东
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:train                                         37.00 CNY
     assets:bank:ningbo
 
-2026-08-07 出差动车：什邡西-成都东（已退）
+2026-08-07 出差动车：什邡西 - 成都东（已退）
+    ; :business:deyang
+    ; :reimbursed:
     expenses:traffic:train                                         30.00 CNY
     assets:bank:ningbo
 
 2026-08-07 退票
+    ; :business:deyang
+    ; :reimbursed:
     assets:bank:ningbo                                             24.00 CNY
     expenses:traffic:train
 
@@ -224,7 +228,7 @@
     expenses:hotel                                                168.49 CNY
     assets:bank:ningbo
 
-2026-08-07 打车：成都东到酒店
+2026-08-07 出差打车：成都东 - 酒店
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                          31.66 CNY
@@ -256,13 +260,13 @@
     expenses:home:rent                                           1200.00 CNY
     assets:bank:ningbo
 
-2026-08-08 打车：酒店到双流t2
+2026-08-08 出差打车：酒店 - 双流t2
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                          26.60 CNY
     assets:wallet:wechat
 
-2026-08-08 打车：虹桥机场到松沪苑
+2026-08-08 出差打车：虹桥机场 - 松沪苑
     ; :business:deyang
     ; :reimbursed:
     expenses:traffic:taxi                                          54.27 CNY
@@ -351,11 +355,11 @@
     expenses:drink:tea                                              6.00 CNY
     assets:bank:ningbo
 
-2026-08-12 松沪苑到秀波路顾戴路
+2026-08-12 公交：松沪苑 - 秀波路顾戴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
-2026-08-12 秀波路顾戴路到中春路颛兴路
+2026-08-12 公交：秀波路顾戴路 - 中春路颛兴路
     expenses:traffic:bus                                            1.00 CNY
     assets:bank:ningbo
 
@@ -383,7 +387,7 @@
     expenses:food:dinner                                           22.90 CNY
     assets:bank:ningbo
 
-2026-08-12 中春路颛兴路到秀波路顾戴路
+2026-08-12 公交：中春路颛兴路 - 秀波路顾戴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
@@ -407,11 +411,11 @@
     expenses:drink:milktea                                         12.40 CNY
     assets:bank:ningbo
 
-2026-08-13 秀波路顾戴路到中春路颛兴路
+2026-08-13 公交：秀波路顾戴路 - 中春路颛兴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
-2026-08-13 中春路颛兴路到秀波路顾戴路
+2026-08-13 公交：中春路颛兴路 - 秀波路顾戴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
@@ -419,15 +423,15 @@
     expenses:home:electricity                                      20.08 CNY
     assets:wallet:wechat
 
-2026-08-14 松沪苑到秀波路顾戴路
+2026-08-14 公交：松沪苑 - 秀波路顾戴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
-2026-08-14 秀波路顾戴路到中春路颛兴路
+2026-08-14 公交：秀波路顾戴路 - 中春路颛兴路
     expenses:traffic:bus                                            1.00 CNY
     assets:bank:ningbo
 
-2026-08-14 秀波路顾戴路到松沪苑
+2026-08-14 公交：秀波路顾戴路 - 松沪苑
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
@@ -457,9 +461,9 @@
 
 2026-08-14 7月工资
     assets:bank:ningbo                                          13696.05 CNY
-    liabilities:deduction:social                                 1428.00 CNY
-    liabilities:deduction:housingfund                             952.00 CNY
-    liabilities:deduction:tax                                      36.99 CNY
+    expenses:social                                              1428.00 CNY
+    assets:housingfund                                            952.00 CNY
+    expenses:tax                                                   36.99 CNY
     income:work:salary
 
 2026-08-14 网购：丽邦抽纸
@@ -505,7 +509,7 @@
     assets:bank:ningbo
 
 2026-08-16 晚饭
-    expenses:food:lunch                                            12.40 CNY
+    expenses:food:dinner                                           12.40 CNY
     assets:bank:ningbo
 
 2026-08-16 奶茶
@@ -528,7 +532,7 @@
     expenses:drink:tea                                              6.50 CNY
     assets:wallet:wechat
 
-2026-08-17 秀波路顾戴路到中春路颛兴路
+2026-08-17 公交：秀波路顾戴路 - 中春路颛兴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
@@ -557,7 +561,7 @@
     expenses:food:dinner                                           14.39 CNY
     assets:bank:ningbo
 
-2026-08-17 中春路颛兴路到秀波路顾戴路
+2026-08-17 公交：中春路颛兴路 - 秀波路顾戴路
     expenses:traffic:bus                                            2.00 CNY
     assets:bank:ningbo
 
@@ -591,7 +595,7 @@
     assets:bank:ningbo
 
 2026-08-19 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -756,7 +760,7 @@
     assets:bank:ningbo
 
 2026-08-24 西瓜+水
-    expenses:food:snack                                            16.00 CNY
+    expenses:food:fruit                                            16.00 CNY
     assets:bank:ningbo
 
 2026-08-24 买菜
@@ -773,7 +777,7 @@
     assets:bank:ningbo
 
 2026-08-25 西瓜+水
-    expenses:food:snack                                            15.00 CNY
+    expenses:food:fruit                                            15.00 CNY
     assets:bank:ningbo
 
 2026-08-25 晚饭
@@ -810,7 +814,7 @@
     assets:bank:ningbo
 
 2026-08-27 公交卡
-    ; :occasion:
+    ; :transit:bus-card
     expenses:traffic:bus                                           30.00 CNY
     assets:bank:ningbo
 
@@ -882,7 +886,7 @@
     expenses:food:lunch                                            18.10 CNY
     assets:bank:ningbo
 
-2026-08-29 网购: 豆包生日礼物(GiiKER 超级井字棋)
+2026-08-29 网购：豆包生日礼物(GiiKER 超级井字棋)
     ; :online:tb
     ; :person:doubao
     ; :occasion:birthday
