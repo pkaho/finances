@@ -1,93 +1,63 @@
 ; ============================================================
-; 月度预算（按真实支出校准，2026-12-06 修订）
-;   校准依据: 2026-05-06 ~ 2026-12-06 共 215 天的个人支出，
-;   已剔除 :business: 出差支出与 expenses:family:support。
-;     实际月均 4,193 元 → 预算目标 3,935 元（约 -6%）
-;     含家庭支持后合计 10,935 元/月
+; 月度生活预算（自 2027-01-01 起）
 ;
-;   - ~ monthly 表示每月生效
-;   - 支出科目写正数；最后一行 equity:budget 是平衡项
-;     （金额 = 各预算之和的相反数，保证预算交易借贷平衡）
-;   - 科目名必须与账本/科目表完全一致
-;   - 出差垫资不设预算：走 :business: 标签，报销到账后净额为零
-;     看个人预算请加过滤: hledger bal --budget not:tag:business
-;   - 一次性支出（护照、体检、机票等）不设月预算，发生时单看
+; 目标: 除房租(1200)外，每月全部生活消费合计 2000
+;       月度总预算 3200 = 房租 1200 + 非房租 2000
 ;
-;   分组顺序: 住 → 吃 → 喝 → 购物 → 出行 → 其他 → 家庭支持
-; ============================================================
-
-~ monthly to 2026-12-31
-    expenses:home:rent                  1200
-    expenses:home:electricity             90
-    expenses:home:water                   40
-    expenses:phone:bill                   45
-    expenses:food:lunch                  400
-    expenses:food:dinner                 530
-    expenses:food:snack                  250
-    expenses:food:fruit                  160
-    expenses:food:supper                  80
-    expenses:food:bread                   40
-    expenses:drink:milktea                60
-    expenses:drink:water                  50
-    expenses:drink:tea                    40
-    expenses:drink:coffee                 30
-    expenses:shopping:grocery            240
-    expenses:shopping:toiletries          45
-    expenses:shopping:clothing           100
-    expenses:shopping:electronics         50
-    expenses:shopping:homeware            30
-    expenses:traffic:train               100
-    expenses:traffic:taxi                 40
-    expenses:traffic:bus                  40
-    expenses:traffic:bike                 15
-    expenses:traffic:metro                10
-    expenses:gifts                       200
-    expenses:personal:haircut             30
-    expenses:digital                      10
-    expenses:entertainment:games          10
-    expenses:family:support            10000
-    equity:budget
-
-; ============================================================
-; 新预算（2027-01-01 起执行）—— 精简为 6 大类
-;   目标: 除房租(1200 固定)外，每月生活消费封顶 2000
-;   实际记账仍用原细分科目；这里用科目集合圈定各大类边界
-;   吃饭不含 fruit（fruit 归入水果奶茶类），避免重复计算
+; 口径:
+;   - 房租单列，不占用 2000 的生活预算
+;   - 不含 :business: 出差支出（垫付报销，不计个人消费）
+;   - 不含 expenses:family:support（家庭支持单列）
+;   - 不含 expenses:social / expenses:tax（工资代扣，不是生活消费）
+;   - 医保、护照、机票、酒店、过路费等一次性/非日常支出不设月预算
+;   - 支出科目写正数；equity:budget 自动冲平
+;   - 查看预算: hledger bal --budget -p 2027-03 expenses
+;
+; 非房租 2000 分配:
+;   吃饭 1040 | 饮品 140 | 水电通讯 182 | 购物日用 255
+;   出行 240  | 人情娱乐杂项 143
 ; ============================================================
 
 ~ monthly from 2027-01-01
-    ; 住：房租固定，另算
+    ; 房租（独立于 2000 生活预算）
     expenses:home:rent                  1200
-    ; 吃饭：午/晚/零食/夜宵/面包/烧烤（不含 fruit）
-    expenses:food:lunch                  480
-    expenses:food:dinner                 480
-    expenses:food:snack                  180
-    expenses:food:supper                  90
-    expenses:food:bread                   40
+    ; 吃饭 1040
+    expenses:food:lunch                  330
+    expenses:food:dinner                 380
+    expenses:food:snack                  120
+    expenses:food:supper                  30
+    expenses:food:bread                   30
     expenses:food:bbq                     30
-    ; 水果奶茶
-    expenses:food:fruit                  120
-    expenses:drink:milktea                70
+    expenses:food:fruit                  110
+    expenses:food:cake                    10
+    ; 饮品 140
+    expenses:drink:milktea                50
     expenses:drink:tea                    30
     expenses:drink:water                  30
-    expenses:drink:coffee                  0
-    ; 出行
-    expenses:traffic:train                60
-    expenses:traffic:taxi                 40
-    expenses:traffic:bus                  30
-    expenses:traffic:metro                15
-    expenses:traffic:bike                  5
-    ; 固定缴费
+    expenses:drink:coffee                 20
+    expenses:drink:milk                   10
+    ; 水电通讯 182
     expenses:home:electricity             90
     expenses:home:water                   40
-    expenses:phone:bill                   45
-    expenses:digital                       5
-    ; 其他日常（极限压缩）
-    expenses:shopping:grocery             60
+    expenses:phone:bill                   40
+    expenses:digital                      10
+    expenses:bank:servicecharge            2
+    ; 购物日用 255
+    expenses:shopping:grocery            150
     expenses:shopping:toiletries          30
-    expenses:shopping:clothing            20
-    expenses:personal:haircut             10
-    expenses:entertainment:games           0
-    ; 家庭支持（budget.py 默认排除，与旧预算一致）
-    expenses:family:support            10000
+    expenses:shopping:clothing            30
+    expenses:shopping:electronics         20
+    expenses:shopping:homeware            15
+    expenses:shopping:medicine            10
+    ; 出行 240
+    expenses:traffic:train               150
+    expenses:traffic:taxi                 30
+    expenses:traffic:bus                  40
+    expenses:traffic:metro                10
+    expenses:traffic:bike                 10
+    ; 人情娱乐杂项 143
+    expenses:gifts                       100
+    expenses:personal:haircut             30
+    expenses:entertainment:games          10
+    expenses:misc:express                  3
     equity:budget
