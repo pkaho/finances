@@ -947,8 +947,6 @@
     assets:bank:ningbo
 
 2026-07-29 出差打车：宾馆 - 现场（补车费）
-    ; :business:deyang
-    ; :reimbursed:
     expenses:traffic:taxi                                           5.00 CNY
     assets:wallet:wechat
 

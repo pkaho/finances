@@ -211,14 +211,10 @@
     assets:bank:ningbo
 
 2026-08-07 出差动车：什邡西 - 成都东（已退）
-    ; :business:deyang
-    ; :reimbursed:
     expenses:traffic:train                                         30.00 CNY
     assets:bank:ningbo
 
 2026-08-07 退票
-    ; :business:deyang
-    ; :reimbursed:
     assets:bank:ningbo                                             24.00 CNY
     expenses:traffic:train
 
