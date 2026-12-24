@@ -5,56 +5,59 @@
 ;       月度总预算 3200 = 房租 1200 + 非房租 2000
 ;
 ; 口径:
+;   - 按非节假日、非出差的日常消费习惯设计
 ;   - 房租单列，不占用 2000 的生活预算
 ;   - 不含 :business: 出差支出（垫付报销，不计个人消费）
 ;   - 不含 expenses:family:support（家庭支持单列）
 ;   - 不含 expenses:social / expenses:tax（工资代扣，不是生活消费）
+;   - 打车、地铁、动车非日常通勤方式，月预算为 0；
+;     节假日回家车票、临时打车按单次支出，不占月度预算
 ;   - 医保、护照、机票、酒店、过路费等一次性/非日常支出不设月预算
 ;   - 支出科目写正数；equity:budget 自动冲平
 ;   - 查看预算: hledger bal --budget -p 2027-03 expenses
 ;
 ; 非房租 2000 分配:
-;   吃饭 1040 | 饮品 140 | 水电通讯 182 | 购物日用 255
-;   出行 240  | 人情娱乐杂项 143
+;   吃饭 1200 | 饮品 150 | 水电通讯 182 | 购物日用 270
+;   出行 55   | 人情娱乐杂项 143
 ; ============================================================
 
 ~ monthly from 2027-01-01
     ; 房租（独立于 2000 生活预算）
     expenses:home:rent                  1200
-    ; 吃饭 1040
-    expenses:food:lunch                  330
-    expenses:food:dinner                 380
-    expenses:food:snack                  120
-    expenses:food:supper                  30
+    ; 吃饭 1200
+    expenses:food:lunch                  365
+    expenses:food:dinner                 435
+    expenses:food:snack                  150
+    expenses:food:supper                  40
     expenses:food:bread                   30
-    expenses:food:bbq                     30
-    expenses:food:fruit                  110
+    expenses:food:bbq                     40
+    expenses:food:fruit                  130
     expenses:food:cake                    10
-    ; 饮品 140
-    expenses:drink:milktea                50
+    ; 饮品 150
+    expenses:drink:milktea                55
     expenses:drink:tea                    30
     expenses:drink:water                  30
     expenses:drink:coffee                 20
-    expenses:drink:milk                   10
+    expenses:drink:milk                   15
     ; 水电通讯 182
     expenses:home:electricity             90
     expenses:home:water                   40
     expenses:phone:bill                   40
     expenses:digital                      10
     expenses:bank:servicecharge            2
-    ; 购物日用 255
-    expenses:shopping:grocery            150
+    ; 购物日用 270（衣服/电子产品按低频小额预留）
+    expenses:shopping:grocery            180
     expenses:shopping:toiletries          30
-    expenses:shopping:clothing            30
-    expenses:shopping:electronics         20
-    expenses:shopping:homeware            15
+    expenses:shopping:homeware            20
+    expenses:shopping:clothing            20
+    expenses:shopping:electronics         10
     expenses:shopping:medicine            10
-    ; 出行 240
-    expenses:traffic:train               150
-    expenses:traffic:taxi                 30
+    ; 出行 55（日常公交 + 共享单车）
     expenses:traffic:bus                  40
-    expenses:traffic:metro                10
-    expenses:traffic:bike                 10
+    expenses:traffic:bike                 15
+    expenses:traffic:taxi                  0
+    expenses:traffic:metro                 0
+    expenses:traffic:train                 0
     ; 人情娱乐杂项 143
     expenses:gifts                       100
     expenses:personal:haircut             30
