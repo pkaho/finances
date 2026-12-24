@@ -1,11 +1,12 @@
 ; ============================================================
 ; 月度生活预算（自 2027-01-01 起）
 ;
-; 目标: 除房租(1200)外，每月全部生活消费合计 2000
-;       月度总预算 3200 = 房租 1200 + 非房租 2000
+; 目标: 除房租(1200)外，每月生活消费不超过 2000
+;       本预算合计 1900，留 100 作为缓冲/储蓄；含房租合计 3100
 ;
 ; 口径:
 ;   - 按非节假日、非出差的日常消费习惯设计
+;   - 减肥口径：减少零食、夜宵、面包、烧烤、水果、蛋糕
 ;   - 房租单列，不占用 2000 的生活预算
 ;   - 不含 :business: 出差支出（垫付报销，不计个人消费）
 ;   - 不含 expenses:family:support（家庭支持单列）
@@ -17,22 +18,22 @@
 ;   - 查看预算: hledger bal --budget -p 2027-03 expenses
 ;
 ; 非房租 2000 分配:
-;   吃饭 1200 | 饮品 150 | 水电通讯 182 | 购物日用 270
-;   出行 55   | 人情娱乐杂项 143
+;   吃饭 1080 | 饮品 150 | 水电通讯 182 | 购物日用 290
+;   出行 55   | 人情娱乐杂项 143 | 缓冲/储蓄 100
 ; ============================================================
 
 ~ monthly from 2027-01-01
     ; 房租（独立于 2000 生活预算）
     expenses:home:rent                  1200
-    ; 吃饭 1200
-    expenses:food:lunch                  365
-    expenses:food:dinner                 435
-    expenses:food:snack                  150
-    expenses:food:supper                  40
-    expenses:food:bread                   30
-    expenses:food:bbq                     40
-    expenses:food:fruit                  130
-    expenses:food:cake                    10
+    ; 吃饭 1080（减肥：压缩零食/夜宵/面包/烧烤/水果/蛋糕）
+    expenses:food:lunch                  380
+    expenses:food:dinner                 475
+    expenses:food:snack                   80
+    expenses:food:supper                  20
+    expenses:food:bread                   20
+    expenses:food:bbq                     20
+    expenses:food:fruit                   80
+    expenses:food:cake                     5
     ; 饮品 150
     expenses:drink:milktea                55
     expenses:drink:tea                    30
@@ -45,8 +46,8 @@
     expenses:phone:bill                   40
     expenses:digital                      10
     expenses:bank:servicecharge            2
-    ; 购物日用 270（衣服/电子产品按低频小额预留）
-    expenses:shopping:grocery            180
+    ; 购物日用 290（衣服/电子产品按低频小额预留，买菜日用品略增）
+    expenses:shopping:grocery            200
     expenses:shopping:toiletries          30
     expenses:shopping:homeware            20
     expenses:shopping:clothing            20
