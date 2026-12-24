@@ -946,7 +946,7 @@
     expenses:food:bread                                             9.00 CNY
     assets:bank:ningbo
 
-2026-07-29 出差打车：宾馆 - 现场（补车费）
+2026-07-29 打车：宾馆 - 现场（补车费，未计入报销）
     expenses:traffic:taxi                                           5.00 CNY
     assets:wallet:wechat
 
