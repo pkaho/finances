@@ -25,15 +25,15 @@
 ~ monthly from 2027-01-01
     ; 房租（独立于 2000 生活预算）
     expenses:home:rent                  1200
-    ; 吃饭 1080（减肥：压缩零食/夜宵/面包/烧烤/水果/蛋糕）
+    ; 吃饭 1080（减肥：压缩零食/水果；夜宵/面包/蛋糕预算并入烧烤）
     expenses:food:lunch                  380
     expenses:food:dinner                 475
     expenses:food:snack                   80
-    expenses:food:supper                  20
-    expenses:food:bread                   20
-    expenses:food:bbq                     20
+    expenses:food:supper                   0
+    expenses:food:bread                    0
+    expenses:food:bbq                     65
     expenses:food:fruit                   80
-    expenses:food:cake                     5
+    expenses:food:cake                     0
     ; 饮品 150
     expenses:drink:milktea                55
     expenses:drink:tea                    30
