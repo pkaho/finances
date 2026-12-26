@@ -615,3 +615,42 @@
 2026-12-24 零食
     expenses:food:snack                                            13.90 CNY
     assets:bank:ningbo
+
+2026-12-25  午饭
+    expenses:food:lunch                                             9.00 CNY
+    assets:bank:ningbo                                             -9.00 CNY
+
+2026-12-25  出差打车：宾馆 - 现场
+    ; :business:deyang:
+    expenses:traffic:taxi                                           7.30 CNY
+    assets:wallet:wechat                                           -7.30 CNY
+
+2026-12-25 出差打车：现场 - 宾馆
+    ; :business:deyang
+    expenses:traffic:taxi                                           7.00 CNY
+    assets:wallet:wechat
+
+
+2026-12-25 晚饭
+    expenses:food:dinner                                            9.00 CNY
+    assets:bank:ningbo
+
+2026-12-25 面包
+    expenses:food:bread                                            24.00 CNY
+    income:discount                                                -0.52 CNY
+    assets:bank:ningbo
+
+2026-12-26 午饭
+    expenses:food:lunch                                            20.00 CNY
+    income:discount                                                -0.51 CNY
+    assets:bank:ningbo
+
+2026-12-26 出差打车：宾馆 - 现场
+    ; :business:deyang
+    expenses:traffic:taxi                                           7.00 CNY
+    assets:bank:ningbo
+
+2026-12-26 出差打车：现场 - 宾馆
+    ; :business:deyang
+    expenses:traffic:taxi                                           7.80 CNY
+    assets:bank:ningbo

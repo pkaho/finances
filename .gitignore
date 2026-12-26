@@ -15,3 +15,6 @@ __pycache__/
 # 录入工具修改账本前的自动留底
 .entry-backups/
 .app-backups/
+
+# daybook 工具留底
+.daybook-backups/
